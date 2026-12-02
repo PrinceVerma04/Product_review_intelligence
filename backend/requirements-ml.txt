@@ -1,0 +1,11 @@
+# Optional ML models (multilingual embeddings, transformer sentiment). Without these the system
+# falls back to offline hashing embeddings and lexicon sentiment.
+# For a CPU-only install first run:  pip install torch --index-url https://download.pytorch.org/whl/cpu
+sentence-transformers>=3.0
+transformers>=4.44
+sentencepiece>=0.2   # XLM-R tokenizer
+protobuf>=4.25
+torch>=2.2
+# Local speech-to-text for LocalASRProvider (optional, large):
+# faster-whisper>=1.0
+# av>=12,<17        # faster-whisper 1.2 passes an argument PyAV 17+ removed

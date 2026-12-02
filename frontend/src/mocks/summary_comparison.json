@@ -1,0 +1,3805 @@
+{
+ "analysis_id": "ae2b6f9b-e5e1-483f-a43d-e902d6ea7356",
+ "language": "hinglish",
+ "method": "extractive",
+ "created_at": "2026-10-03T17:43:22.366584",
+ "report": {
+  "schema_version": 1,
+  "language": "hinglish",
+  "disclaimer": "Yeh video aur uske comments mein mili reviewer aur community feedback ka evidence-based summary hai. Yeh product par final verdict nahi hai.",
+  "video": {
+   "id": "demoVideo06",
+   "title": "Veltra Edge 9 vs Nimbus Pulse 9 ⚔️ Kaunsa Le? Camera, Battery, Gaming Comparison",
+   "channel": "Versus Verdict",
+   "url": "https://www.youtube.com/watch?v=demoVideo06",
+   "thumbnail_url": null,
+   "duration_seconds": 862,
+   "published_at": "2026-07-03T00:00:00+00:00",
+   "view_count": null,
+   "like_count": null,
+   "comment_count": 40,
+   "has_paid_product_placement": null
+  },
+  "products": [
+   {
+    "key": "A",
+    "name": "Veltra Edge 9",
+    "brand": "Veltra",
+    "model": "Edge 9",
+    "category": "smartphone",
+    "confidence": 0.948,
+    "source": "detected"
+   },
+   {
+    "key": "B",
+    "name": "Nimbus Pulse 9",
+    "brand": "Nimbus",
+    "model": "Pulse 9",
+    "category": "smartphone",
+    "confidence": 0.948,
+    "source": "detected"
+   }
+  ],
+  "needs_product_confirmation": false,
+  "category": "smartphone",
+  "quick_summary": [
+   {
+    "text": "Yeh Veltra Edge 9 vs Nimbus Pulse 9 ka evidence-based summary hai, jo reviewer ki video aur 30 relevant comments par based hai.",
+    "evidence_ids": [
+     "T2",
+     "C1"
+    ],
+    "aspect": null
+   },
+   {
+    "text": "Sabse zyada tareef: Camera (Veltra Edge 9), Camera (Nimbus Pulse 9) aur Design (Veltra Edge 9).",
+    "evidence_ids": [
+     "C2",
+     "T3"
+    ],
+    "aspect": null
+   },
+   {
+    "text": "Sabse zyada complaints: Software / updates (Nimbus Pulse 9), Heating / thermals (Veltra Edge 9) aur Performance (Nimbus Pulse 9).",
+    "evidence_ids": [
+     "C15",
+     "C6",
+     "T4"
+    ],
+    "aspect": null
+   },
+   {
+    "text": "Software / updates (Nimbus Pulse 9) par reviewer aur comments ki raay alag hai; dono sides neeche di gayi hain.",
+    "evidence_ids": [
+     "T11",
+     "C15"
+    ],
+    "aspect": null
+   },
+   {
+    "text": "Design (Veltra Edge 9), Design (Nimbus Pulse 9) aur Performance (Nimbus Pulse 9) ke liye evidence kam hai.",
+    "evidence_ids": [
+     "T3",
+     "T4"
+    ],
+    "aspect": null
+   }
+  ],
+  "key_positives": [
+   {
+    "text": "Camera (Veltra Edge 9): 2 independent comments mein se 2 positive hain",
+    "evidence_ids": [
+     "C2",
+     "C8"
+    ],
+    "aspect": "camera",
+    "product_key": "A",
+    "source_type": "community"
+   },
+   {
+    "text": "Camera (Nimbus Pulse 9): 3 independent comments mein se 3 positive hain",
+    "evidence_ids": [
+     "C2",
+     "C11",
+     "C12"
+    ],
+    "aspect": "camera",
+    "product_key": "B",
+    "source_type": "community"
+   },
+   {
+    "text": "Design (Veltra Edge 9): reviewer positive hai (comments mein kam feedback)",
+    "evidence_ids": [
+     "T3"
+    ],
+    "aspect": "design",
+    "product_key": "A",
+    "source_type": "reviewer"
+   },
+   {
+    "text": "Design (Nimbus Pulse 9): reviewer positive hai (comments mein kam feedback)",
+    "evidence_ids": [
+     "T3"
+    ],
+    "aspect": "design",
+    "product_key": "B",
+    "source_type": "reviewer"
+   },
+   {
+    "text": "Software / updates (Veltra Edge 9): reviewer positive hai (comments mein kam feedback)",
+    "evidence_ids": [
+     "T11"
+    ],
+    "aspect": "software",
+    "product_key": "A",
+    "source_type": "reviewer"
+   }
+  ],
+  "key_negatives": [
+   {
+    "text": "Software / updates (Nimbus Pulse 9): 2 independent comments mein se 1 problems bata rahe hain, lekin reviewer positive hai",
+    "evidence_ids": [
+     "C15"
+    ],
+    "aspect": "software",
+    "product_key": "B",
+    "source_type": "community"
+   },
+   {
+    "text": "Heating / thermals (Veltra Edge 9): 3 independent comments mein se 3 problems bata rahe hain; reviewer bhi critical hai",
+    "evidence_ids": [
+     "C6",
+     "C14",
+     "C19",
+     "T5"
+    ],
+    "aspect": "heating",
+    "product_key": "A",
+    "source_type": "combined"
+   },
+   {
+    "text": "Performance (Nimbus Pulse 9): reviewer critical hai (comments mein kam feedback)",
+    "evidence_ids": [
+     "T4"
+    ],
+    "aspect": "performance",
+    "product_key": "B",
+    "source_type": "reviewer"
+   },
+   {
+    "text": "Performance (Veltra Edge 9): reviewer critical hai (comments mein kam feedback)",
+    "evidence_ids": [
+     "T4"
+    ],
+    "aspect": "performance",
+    "product_key": "A",
+    "source_type": "reviewer"
+   },
+   {
+    "text": "Heating / thermals (Nimbus Pulse 9): reviewer critical hai (comments mein kam feedback)",
+    "evidence_ids": [
+     "T5"
+    ],
+    "aspect": "heating",
+    "product_key": "B",
+    "source_type": "reviewer"
+   }
+  ],
+  "aspects": [
+   {
+    "aspect": "camera",
+    "display": "Camera",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "positive",
+    "community": {
+     "positive": 2,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "independent": 3,
+     "opinionated": 2,
+     "positive_share": 1.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "neutral",
+    "reviewer": {
+     "mentions": 4,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 3,
+     "mixed": 0,
+     "net_score": 0.1
+    },
+    "agreement": "partial",
+    "confidence": "moderate",
+    "confidence_basis": {
+     "independent_comments": 2,
+     "agreement": 1.0,
+     "sources": 2,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 1
+    },
+    "evidence_ids": [
+     "T8",
+     "T9",
+     "C2",
+     "C8",
+     "D2"
+    ],
+    "evidence_keys": {
+     "positive": [
+      "C2",
+      "C8"
+     ],
+     "negative": [],
+     "neutral": [
+      "C24"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T8",
+      "T9",
+      "T10",
+      "T15"
+     ],
+     "reviewer_positive": [
+      "T8"
+     ],
+     "reviewer_negative": [
+      "T9"
+     ],
+     "description": [
+      "D2"
+     ]
+    },
+    "note": "Camera (Veltra Edge 9): comments positive, reviewer neutral."
+   },
+   {
+    "aspect": "camera",
+    "display": "Camera",
+    "product_key": "B",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "positive",
+    "community": {
+     "positive": 3,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "independent": 4,
+     "opinionated": 3,
+     "positive_share": 1.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "neutral",
+    "reviewer": {
+     "mentions": 3,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 2,
+     "mixed": 0,
+     "net_score": 0.1
+    },
+    "agreement": "partial",
+    "confidence": "moderate",
+    "confidence_basis": {
+     "independent_comments": 3,
+     "agreement": 1.0,
+     "sources": 2,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 1
+    },
+    "evidence_ids": [
+     "T8",
+     "T9",
+     "C2",
+     "C11",
+     "C12",
+     "D2"
+    ],
+    "evidence_keys": {
+     "positive": [
+      "C2",
+      "C11",
+      "C12"
+     ],
+     "negative": [],
+     "neutral": [
+      "C24"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T8",
+      "T9",
+      "T15"
+     ],
+     "reviewer_positive": [
+      "T8"
+     ],
+     "reviewer_negative": [
+      "T9"
+     ],
+     "description": [
+      "D2"
+     ]
+    },
+    "note": "Camera (Veltra Edge 9): comments positive, reviewer neutral."
+   },
+   {
+    "aspect": "software",
+    "display": "Software / updates",
+    "product_key": "B",
+    "origin": "ontology",
+    "sentiment": "negative",
+    "community_sentiment": "negative",
+    "community": {
+     "positive": 0,
+     "negative": 1,
+     "neutral": 0,
+     "mixed": 1,
+     "independent": 2,
+     "opinionated": 2,
+     "positive_share": 0.25,
+     "negative_share": 0.75,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 3,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 2,
+     "mixed": 0,
+     "net_score": 0.9
+    },
+    "agreement": "conflict",
+    "confidence": "moderate",
+    "confidence_basis": {
+     "independent_comments": 2,
+     "agreement": 0.75,
+     "sources": 2,
+     "has_reviewer": true,
+     "conflicting_evidence": true,
+     "clusters": 2
+    },
+    "evidence_ids": [
+     "T11",
+     "T12",
+     "C15"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [
+      "C15"
+     ],
+     "neutral": [],
+     "mixed": [
+      "C1"
+     ],
+     "reviewer": [
+      "T11",
+      "T12",
+      "T15"
+     ],
+     "reviewer_positive": [
+      "T11"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "Software / updates (Nimbus Pulse 9): comments negative, reviewer positive."
+   },
+   {
+    "aspect": "design",
+    "display": "Design",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "independent": 1,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 4,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 3,
+     "mixed": 0,
+     "net_score": 0.864
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T3",
+     "T2"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [
+      "C2"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T3",
+      "T2",
+      "T8",
+      "T9"
+     ],
+     "reviewer_positive": [
+      "T3"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "Design (Veltra Edge 9): comments bahut kam comments, reviewer positive."
+   },
+   {
+    "aspect": "design",
+    "display": "Design",
+    "product_key": "B",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "independent": 1,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 4,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 3,
+     "mixed": 0,
+     "net_score": 0.864
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T3",
+     "T2"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [
+      "C2"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T3",
+      "T2",
+      "T8",
+      "T9"
+     ],
+     "reviewer_positive": [
+      "T3"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "Design (Veltra Edge 9): comments bahut kam comments, reviewer positive."
+   },
+   {
+    "aspect": "performance",
+    "display": "Performance",
+    "product_key": "B",
+    "origin": "ontology",
+    "sentiment": "negative",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "independent": 1,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "negative",
+    "reviewer": {
+     "mentions": 3,
+     "positive": 0,
+     "negative": 0,
+     "neutral": 2,
+     "mixed": 1,
+     "net_score": -0.42
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T4",
+     "T5"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [
+      "C10"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T4",
+      "T5",
+      "T15"
+     ],
+     "reviewer_positive": [],
+     "reviewer_negative": [
+      "T4"
+     ],
+     "description": []
+    },
+    "note": "Performance (Nimbus Pulse 9): comments bahut kam comments, reviewer negative."
+   },
+   {
+    "aspect": "performance",
+    "display": "Performance",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "negative",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 4,
+     "mixed": 0,
+     "independent": 4,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "negative",
+    "reviewer": {
+     "mentions": 3,
+     "positive": 0,
+     "negative": 0,
+     "neutral": 2,
+     "mixed": 1,
+     "net_score": -0.42
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T4",
+     "T5"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [
+      "C4",
+      "C6",
+      "C14"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T4",
+      "T5",
+      "T15"
+     ],
+     "reviewer_positive": [],
+     "reviewer_negative": [
+      "T4"
+     ],
+     "description": []
+    },
+    "note": "Performance (Nimbus Pulse 9): comments bahut kam comments, reviewer negative."
+   },
+   {
+    "aspect": "software",
+    "display": "Software / updates",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 0,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 3,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 2,
+     "mixed": 0,
+     "net_score": 0.9
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T11",
+     "T12"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T11",
+      "T12",
+      "T15"
+     ],
+     "reviewer_positive": [
+      "T11"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "Software / updates (Nimbus Pulse 9): comments negative, reviewer positive."
+   },
+   {
+    "aspect": "battery",
+    "display": "Battery",
+    "product_key": "B",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 1,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "independent": 2,
+     "opinionated": 1,
+     "positive_share": 1.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 2,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "net_score": 0.65
+    },
+    "agreement": "reviewer_only",
+    "confidence": "moderate",
+    "confidence_basis": {
+     "independent_comments": 1,
+     "agreement": 1.0,
+     "sources": 2,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 1
+    },
+    "evidence_ids": [
+     "T6",
+     "T15",
+     "C10"
+    ],
+    "evidence_keys": {
+     "positive": [
+      "C10"
+     ],
+     "negative": [],
+     "neutral": [
+      "C13"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T6",
+      "T15"
+     ],
+     "reviewer_positive": [
+      "T6"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "Battery (Nimbus Pulse 9): comments bahut kam comments, reviewer positive."
+   },
+   {
+    "aspect": "heating",
+    "display": "Heating / thermals",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "negative",
+    "community_sentiment": "negative",
+    "community": {
+     "positive": 0,
+     "negative": 3,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 3,
+     "opinionated": 3,
+     "positive_share": 0.0,
+     "negative_share": 1.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "negative",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 0,
+     "negative": 1,
+     "neutral": 0,
+     "mixed": 0,
+     "net_score": -0.96
+    },
+    "agreement": "agree",
+    "confidence": "moderate",
+    "confidence_basis": {
+     "independent_comments": 3,
+     "agreement": 1.0,
+     "sources": 2,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 1
+    },
+    "evidence_ids": [
+     "T5",
+     "C6",
+     "C14",
+     "C19"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [
+      "C6",
+      "C14",
+      "C19"
+     ],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T5"
+     ],
+     "reviewer_positive": [],
+     "reviewer_negative": [
+      "T5"
+     ],
+     "description": []
+    },
+    "note": "Heating / thermals (Veltra Edge 9): comments negative, reviewer negative."
+   },
+   {
+    "aspect": "charging",
+    "display": "Charging",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "mixed",
+    "community_sentiment": "mixed",
+    "community": {
+     "positive": 1,
+     "negative": 1,
+     "neutral": 1,
+     "mixed": 0,
+     "independent": 3,
+     "opinionated": 2,
+     "positive_share": 0.5,
+     "negative_share": 0.5,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "neutral",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "net_score": 0.0
+    },
+    "agreement": "partial",
+    "confidence": "moderate",
+    "confidence_basis": {
+     "independent_comments": 2,
+     "agreement": 0.5,
+     "sources": 2,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 2
+    },
+    "evidence_ids": [
+     "T7",
+     "C8",
+     "C5"
+    ],
+    "evidence_keys": {
+     "positive": [
+      "C8"
+     ],
+     "negative": [
+      "C5"
+     ],
+     "neutral": [
+      "C9"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T7"
+     ],
+     "reviewer_positive": [],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "Charging (Veltra Edge 9): comments mixed, reviewer neutral."
+   },
+   {
+    "aspect": "price",
+    "display": "Price / value",
+    "product_key": "B",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 0,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 2,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "net_score": 0.36
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T2",
+     "T14"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T2",
+      "T14"
+     ],
+     "reviewer_positive": [
+      "T2"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "Price / value (Nimbus Pulse 9): comments bahut kam comments, reviewer positive."
+   },
+   {
+    "aspect": "battery",
+    "display": "Battery",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 0,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 2,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "net_score": 0.65
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T6",
+     "T15"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T6",
+      "T15"
+     ],
+     "reviewer_positive": [
+      "T6"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "Battery (Nimbus Pulse 9): comments bahut kam comments, reviewer positive."
+   },
+   {
+    "aspect": "price",
+    "display": "Price / value",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 0,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 2,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "net_score": 0.36
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T2",
+     "T14"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T2",
+      "T14"
+     ],
+     "reviewer_positive": [
+      "T2"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "Price / value (Nimbus Pulse 9): comments bahut kam comments, reviewer positive."
+   },
+   {
+    "aspect": "build",
+    "display": "Build quality",
+    "product_key": "B",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 0,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "net_score": 0.65
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T2"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T2"
+     ],
+     "reviewer_positive": [
+      "T2"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "Build quality (Nimbus Pulse 9): comments bahut kam comments, reviewer positive."
+   },
+   {
+    "aspect": "display",
+    "display": "Display",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "insufficient",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 0,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "neutral",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "net_score": 0.0
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T3",
+     "D1"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T3"
+     ],
+     "reviewer_positive": [],
+     "reviewer_negative": [],
+     "description": [
+      "D1",
+      "D3"
+     ]
+    },
+    "note": null
+   },
+   {
+    "aspect": "heating",
+    "display": "Heating / thermals",
+    "product_key": "B",
+    "origin": "ontology",
+    "sentiment": "negative",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 0,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "negative",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 0,
+     "negative": 1,
+     "neutral": 0,
+     "mixed": 0,
+     "net_score": -0.96
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T5"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T5"
+     ],
+     "reviewer_positive": [],
+     "reviewer_negative": [
+      "T5"
+     ],
+     "description": []
+    },
+    "note": "Heating / thermals (Veltra Edge 9): comments negative, reviewer negative."
+   },
+   {
+    "aspect": "audio",
+    "display": "Speakers / audio",
+    "product_key": "B",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 0,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "net_score": 0.62
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T13"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T13"
+     ],
+     "reviewer_positive": [
+      "T13"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": null
+   },
+   {
+    "aspect": "connectivity",
+    "display": "Connectivity",
+    "product_key": "B",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "independent": 1,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "net_score": 0.84
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T8"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [
+      "C16"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T8"
+     ],
+     "reviewer_positive": [
+      "T8"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": null
+   },
+   {
+    "aspect": "build",
+    "display": "Build quality",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 0,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "net_score": 0.65
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T2"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T2"
+     ],
+     "reviewer_positive": [
+      "T2"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "Build quality (Nimbus Pulse 9): comments bahut kam comments, reviewer positive."
+   },
+   {
+    "aspect": "charging",
+    "display": "Charging",
+    "product_key": "B",
+    "origin": "ontology",
+    "sentiment": "insufficient",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "independent": 1,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "neutral",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "net_score": 0.0
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T7"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [
+      "C13"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T7"
+     ],
+     "reviewer_positive": [],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "Charging (Veltra Edge 9): comments mixed, reviewer neutral."
+   },
+   {
+    "aspect": "audio",
+    "display": "Speakers / audio",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 0,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "net_score": 0.62
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T13"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T13"
+     ],
+     "reviewer_positive": [
+      "T13"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": null
+   },
+   {
+    "aspect": "connectivity",
+    "display": "Connectivity",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 0,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "net_score": 0.84
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T8"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T8"
+     ],
+     "reviewer_positive": [
+      "T8"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": null
+   },
+   {
+    "aspect": "display",
+    "display": "Display",
+    "product_key": "B",
+    "origin": "ontology",
+    "sentiment": "insufficient",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 0,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "neutral",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "net_score": 0.0
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T3",
+     "D1"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T3"
+     ],
+     "reviewer_positive": [],
+     "reviewer_negative": [],
+     "description": [
+      "D1",
+      "D3"
+     ]
+    },
+    "note": null
+   }
+  ],
+  "comparison": [
+   {
+    "aspect": "camera",
+    "display": "Camera",
+    "products": {
+     "A": {
+      "community_sentiment": "positive",
+      "reviewer_stance": "neutral",
+      "positive": 2,
+      "negative": 0,
+      "independent": 3,
+      "confidence": "moderate",
+      "evidence_ids": [
+       "T8",
+       "C2"
+      ]
+     },
+     "B": {
+      "community_sentiment": "positive",
+      "reviewer_stance": "neutral",
+      "positive": 3,
+      "negative": 0,
+      "independent": 4,
+      "confidence": "moderate",
+      "evidence_ids": [
+       "T8",
+       "C2"
+      ]
+     }
+    }
+   },
+   {
+    "aspect": "software",
+    "display": "Software / updates",
+    "products": {
+     "B": {
+      "community_sentiment": "negative",
+      "reviewer_stance": "positive",
+      "positive": 0,
+      "negative": 1,
+      "independent": 2,
+      "confidence": "moderate",
+      "evidence_ids": [
+       "T11",
+       "C15"
+      ]
+     },
+     "A": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "positive",
+      "positive": 0,
+      "negative": 0,
+      "independent": 0,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T11"
+      ]
+     }
+    }
+   },
+   {
+    "aspect": "design",
+    "display": "Design",
+    "products": {
+     "A": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "positive",
+      "positive": 0,
+      "negative": 0,
+      "independent": 1,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T3"
+      ]
+     },
+     "B": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "positive",
+      "positive": 0,
+      "negative": 0,
+      "independent": 1,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T3"
+      ]
+     }
+    }
+   },
+   {
+    "aspect": "performance",
+    "display": "Performance",
+    "products": {
+     "B": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "negative",
+      "positive": 0,
+      "negative": 0,
+      "independent": 1,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T4"
+      ]
+     },
+     "A": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "negative",
+      "positive": 0,
+      "negative": 0,
+      "independent": 4,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T4"
+      ]
+     }
+    }
+   },
+   {
+    "aspect": "battery",
+    "display": "Battery",
+    "products": {
+     "B": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "positive",
+      "positive": 1,
+      "negative": 0,
+      "independent": 2,
+      "confidence": "moderate",
+      "evidence_ids": [
+       "T6",
+       "C10"
+      ]
+     },
+     "A": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "positive",
+      "positive": 0,
+      "negative": 0,
+      "independent": 0,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T6"
+      ]
+     }
+    }
+   },
+   {
+    "aspect": "heating",
+    "display": "Heating / thermals",
+    "products": {
+     "A": {
+      "community_sentiment": "negative",
+      "reviewer_stance": "negative",
+      "positive": 0,
+      "negative": 3,
+      "independent": 3,
+      "confidence": "moderate",
+      "evidence_ids": [
+       "T5",
+       "C6"
+      ]
+     },
+     "B": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "negative",
+      "positive": 0,
+      "negative": 0,
+      "independent": 0,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T5"
+      ]
+     }
+    }
+   },
+   {
+    "aspect": "charging",
+    "display": "Charging",
+    "products": {
+     "A": {
+      "community_sentiment": "mixed",
+      "reviewer_stance": "neutral",
+      "positive": 1,
+      "negative": 1,
+      "independent": 3,
+      "confidence": "moderate",
+      "evidence_ids": [
+       "T7",
+       "C8",
+       "C5"
+      ]
+     },
+     "B": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "neutral",
+      "positive": 0,
+      "negative": 0,
+      "independent": 1,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T7"
+      ]
+     }
+    }
+   },
+   {
+    "aspect": "price",
+    "display": "Price / value",
+    "products": {
+     "B": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "positive",
+      "positive": 0,
+      "negative": 0,
+      "independent": 0,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T2"
+      ]
+     },
+     "A": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "positive",
+      "positive": 0,
+      "negative": 0,
+      "independent": 0,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T2"
+      ]
+     }
+    }
+   },
+   {
+    "aspect": "build",
+    "display": "Build quality",
+    "products": {
+     "B": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "positive",
+      "positive": 0,
+      "negative": 0,
+      "independent": 0,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T2"
+      ]
+     },
+     "A": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "positive",
+      "positive": 0,
+      "negative": 0,
+      "independent": 0,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T2"
+      ]
+     }
+    }
+   },
+   {
+    "aspect": "display",
+    "display": "Display",
+    "products": {
+     "A": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "neutral",
+      "positive": 0,
+      "negative": 0,
+      "independent": 0,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T3"
+      ]
+     },
+     "B": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "neutral",
+      "positive": 0,
+      "negative": 0,
+      "independent": 0,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T3"
+      ]
+     }
+    }
+   },
+   {
+    "aspect": "audio",
+    "display": "Speakers / audio",
+    "products": {
+     "B": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "positive",
+      "positive": 0,
+      "negative": 0,
+      "independent": 0,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T13"
+      ]
+     },
+     "A": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "positive",
+      "positive": 0,
+      "negative": 0,
+      "independent": 0,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T13"
+      ]
+     }
+    }
+   },
+   {
+    "aspect": "connectivity",
+    "display": "Connectivity",
+    "products": {
+     "B": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "positive",
+      "positive": 0,
+      "negative": 0,
+      "independent": 1,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T8"
+      ]
+     },
+     "A": {
+      "community_sentiment": "insufficient",
+      "reviewer_stance": "positive",
+      "positive": 0,
+      "negative": 0,
+      "independent": 0,
+      "confidence": "limited",
+      "evidence_ids": [
+       "T8"
+      ]
+     }
+    }
+   }
+  ],
+  "reviewer_perspective": [
+   {
+    "text": "Reviewer in cheezon se khush hai: Software / updates (Nimbus Pulse 9), Design (Veltra Edge 9), Design (Nimbus Pulse 9), Software / updates (Veltra Edge 9) aur Battery (Nimbus Pulse 9).",
+    "evidence_ids": [
+     "T11",
+     "T3",
+     "T6"
+    ],
+    "aspect": null
+   },
+   {
+    "text": "Reviewer in cheezon ki aalochna karta hai: Performance (Nimbus Pulse 9), Performance (Veltra Edge 9), Heating / thermals (Veltra Edge 9) aur Heating / thermals (Nimbus Pulse 9).",
+    "evidence_ids": [
+     "T4",
+     "T5"
+    ],
+    "aspect": null
+   }
+  ],
+  "community_perspective": [
+   {
+    "text": "Comments zyadatar in par positive hain: Camera (Veltra Edge 9) aur Camera (Nimbus Pulse 9).",
+    "evidence_ids": [
+     "C2"
+    ],
+    "aspect": null
+   },
+   {
+    "text": "Comments mein zyadatar in par problems batayi gayi hain: Software / updates (Nimbus Pulse 9) aur Heating / thermals (Veltra Edge 9).",
+    "evidence_ids": [
+     "C15",
+     "C6"
+    ],
+    "aspect": null
+   },
+   {
+    "text": "In par comments bante hue hain: Charging (Veltra Edge 9).",
+    "evidence_ids": [
+     "C5",
+     "C8"
+    ],
+    "aspect": null
+   },
+   {
+    "text": "4 relevant comments mein users ne khud use karne ka claim kiya hai (verified nahi).",
+    "evidence_ids": [
+     "C1",
+     "C2",
+     "C3"
+    ],
+    "aspect": null
+   }
+  ],
+  "common_experiences": [
+   {
+    "text": "3 independent comments mein yeh baat aayi (Camera, positive): “I own the Pulse 9 and honestly the camera is way better than this video makes it look”",
+    "evidence_ids": [
+     "C2",
+     "C11",
+     "C12"
+    ],
+    "aspect": "camera",
+    "product_key": "B",
+    "cluster_key": "B:camera:positive:0",
+    "independent_count": 3,
+    "sentiment": "positive"
+   },
+   {
+    "text": "3 independent comments mein yeh baat aayi (Heating / thermals, negative): “My Edge 9 does get warm after 30-40 mins of gaming like he said”",
+    "evidence_ids": [
+     "C6",
+     "C14",
+     "C19"
+    ],
+    "aspect": "heating",
+    "product_key": "A",
+    "cluster_key": "A:heating:negative:0",
+    "independent_count": 3,
+    "sentiment": "negative"
+   },
+   {
+    "text": "2 independent comments mein yeh baat aayi (Camera, positive): “I own the Pulse 9 and honestly the camera is way better than this video makes it look”",
+    "evidence_ids": [
+     "C2",
+     "C8"
+    ],
+    "aspect": "camera",
+    "product_key": "A",
+    "cluster_key": "A:camera:positive:0",
+    "independent_count": 2,
+    "sentiment": "positive"
+   }
+  ],
+  "conflicts": [
+   {
+    "aspect": "software",
+    "display": "Software / updates",
+    "product_key": "B",
+    "type": "reviewer_vs_community",
+    "severity": 0.396,
+    "text": "Software / updates (Nimbus Pulse 9): reviewer ki raay positive hai, jabki 2 independent comments negative experience batate hain. Available evidence se ek consistent experience sabit nahi hota.",
+    "evidence_ids": [
+     "T11",
+     "C15",
+     "C1"
+    ],
+    "side_a": {
+     "label": "reviewer",
+     "sentiment": "positive",
+     "count": 1,
+     "evidence_keys": [
+      "T11"
+     ]
+    },
+    "side_b": {
+     "label": "community",
+     "sentiment": "negative",
+     "count": 2,
+     "share": 0.75,
+     "evidence_keys": [
+      "C15",
+      "C1"
+     ]
+    }
+   }
+  ],
+  "product_information": {
+   "facts": [
+    {
+     "evidence_id": "D1",
+     "text": "6.7\" AMOLED 120Hz | Kestrel K8 | 12/256GB",
+     "aspects": [
+      "display"
+     ]
+    },
+    {
+     "evidence_id": "D2",
+     "text": "50MP OIS main + 12MP UW | 5000mAh, 90W",
+     "aspects": [
+      "camera"
+     ]
+    },
+    {
+     "evidence_id": "D3",
+     "text": "6.6\" AMOLED 120Hz | Helix H5 | 8/256GB",
+     "aspects": [
+      "display"
+     ]
+    },
+    {
+     "evidence_id": "D4",
+     "text": "108MP main + 8MP UW | 6000mAh, 45W",
+     "aspects": []
+    }
+   ],
+   "flags": {
+    "links": 2,
+    "affiliate_links": 2,
+    "store_links": 0,
+    "chapters": [
+     {
+      "start_seconds": 0,
+      "title": "Intro"
+     },
+     {
+      "start_seconds": 22,
+      "title": "Design & Build"
+     },
+     {
+      "start_seconds": 75,
+      "title": "Display"
+     },
+     {
+      "start_seconds": 130,
+      "title": "Performance & Gaming"
+     },
+     {
+      "start_seconds": 200,
+      "title": "Heating"
+     },
+     {
+      "start_seconds": 255,
+      "title": "Battery"
+     },
+     {
+      "start_seconds": 325,
+      "title": "Charging"
+     },
+     {
+      "start_seconds": 370,
+      "title": "Camera"
+     },
+     {
+      "start_seconds": 565,
+      "title": "Software & Updates"
+     },
+     {
+      "start_seconds": 665,
+      "title": "Speakers"
+     },
+     {
+      "start_seconds": 710,
+      "title": "Price"
+     },
+     {
+      "start_seconds": 760,
+      "title": "Verdict"
+     }
+    ],
+    "specs": [
+     "6.7\" AMOLED 120Hz | Kestrel K8 | 12/256GB",
+     "50MP OIS main + 12MP UW | 5000mAh, 90W",
+     "6.6\" AMOLED 120Hz | Helix H5 | 8/256GB",
+     "108MP main + 8MP UW | 6000mAh, 45W"
+    ],
+    "prices": [
+     "₹34,999",
+     "₹32,999"
+    ],
+    "hashtags": [],
+    "is_sponsored": true,
+    "sponsor_indicators": [
+     "paid_promotion"
+    ],
+    "has_affiliate_links": true,
+    "review_unit_provided": false
+   },
+   "has_paid_product_placement": null
+  },
+  "useful_comments": [
+   "C1",
+   "C2",
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "C8",
+   "C9",
+   "C10"
+  ],
+  "transcript_moments": [
+   {
+    "evidence_id": "T2",
+    "timestamp": "0:22",
+    "start_time": 22.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=22s",
+    "text": "Design me Veltra Edge 9 ka glass back aur metal frame zyada premium lagta hai. Nimbus Pulse 9 me plastic frame hai, jo halka toh hai lekin thoda sasta feel deta hai.",
+    "aspects": [
+     {
+      "aspect": "build",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "design",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "price",
+      "sentiment": "positive"
+     }
+    ]
+   },
+   {
+    "evidence_id": "T3",
+    "timestamp": "1:15",
+    "start_time": 75.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=75s",
+    "text": "Display dono ka AMOLED hai, 120 hertz. Edge 9 dhoop me thoda zyada bright hai, lekin Pulse 9 ke colours bhi kaafi acche hai. Yahan dono ko barabar number.",
+    "aspects": [
+     {
+      "aspect": "display",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "design",
+      "sentiment": "positive"
+     }
+    ]
+   },
+   {
+    "evidence_id": "T5",
+    "timestamp": "3:20",
+    "start_time": 200.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=200s",
+    "text": "Heating ki baat karein toh Edge 9 lambi gaming me thoda garam hota hai, jabki Pulse 9 normal rehta hai.",
+    "aspects": [
+     {
+      "aspect": "heating",
+      "sentiment": "negative"
+     },
+     {
+      "aspect": "performance",
+      "sentiment": "neutral"
+     }
+    ]
+   },
+   {
+    "evidence_id": "T6",
+    "timestamp": "4:15",
+    "start_time": 255.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=255s",
+    "text": "Battery me Pulse 9 ka koi muqabla nahi. 6000 mAh ki battery hai aur mujhe aaram se 8 ghante screen on time mila. Edge 9 ki 5000 mAh battery bhi theek hai, normal use me pura din nikal deti hai.",
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "positive"
+     }
+    ]
+   },
+   {
+    "evidence_id": "T8",
+    "timestamp": "6:10",
+    "start_time": 370.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=370s",
+    "text": "Ab camera. Edge 9 ka 50 megapixel main sensor natural colours deta hai, aur dynamic range bahut accha hai. Pulse 9 ki photos zyada saturated aur over-sharpened lagti hai, khaaskar skin tones me.",
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "connectivity",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "design",
+      "sentiment": "neutral"
+     }
+    ]
+   },
+   {
+    "evidence_id": "T11",
+    "timestamp": "9:25",
+    "start_time": 565.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=565s",
+    "text": "Software me Nimbus ka NimbusOS bahut clean hai, koi ads nahi, koi bloatware nahi. Veltra ke UI me kuch preinstalled apps hai, jo aap hata sakte hai.",
+    "aspects": [
+     {
+      "aspect": "software",
+      "sentiment": "positive"
+     }
+    ]
+   },
+   {
+    "evidence_id": "T13",
+    "timestamp": "11:05",
+    "start_time": 665.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=665s",
+    "text": "Speakers me Edge 9 ke stereo speakers zyada loud hai. Pulse 9 ke speakers theek-thaak hai.",
+    "aspects": [
+     {
+      "aspect": "audio",
+      "sentiment": "positive"
+     }
+    ]
+   },
+   {
+    "evidence_id": "T15",
+    "timestamp": "12:40",
+    "start_time": 760.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=760s",
+    "text": "Toh verdict: agar aapko camera aur gaming chahiye toh Veltra Edge 9 lijiye. Agar battery aur clean software aapki priority hai, toh Nimbus Pulse 9 better choice hai.",
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "performance",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "battery",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "software",
+      "sentiment": "neutral"
+     }
+    ]
+   }
+  ],
+  "statistics": {
+   "comments_fetched": 40,
+   "top_level_comments": 35,
+   "replies": 5,
+   "comments_reported_by_youtube": 40,
+   "relevant_comments": 30,
+   "spam_filtered": 1,
+   "duplicates": 0,
+   "injection_flagged": 0,
+   "claimed_experience_comments": 4,
+   "languages": {
+    "en": 16,
+    "hinglish": 10,
+    "mixed": 8,
+    "hi": 6
+   },
+   "relevant_languages": {
+    "en": 10,
+    "hinglish": 8,
+    "mixed": 8,
+    "hi": 4
+   },
+   "comment_types": {
+    "comparison": 12,
+    "off_topic": 8,
+    "feature_discussion": 5,
+    "product_experience": 4,
+    "product_praise": 4,
+    "technical_question": 3,
+    "meme_joke": 1,
+    "product_criticism": 1,
+    "spam": 1,
+    "price_discussion": 1
+   },
+   "transcript_available": true,
+   "transcript_provider": "sample_fixture",
+   "transcript_language": "hinglish",
+   "transcript_auto_generated": false,
+   "clusters": 12,
+   "aspects": 24,
+   "content_language": "hinglish"
+  },
+  "clusters": [
+   {
+    "key": "B:camera:positive:0",
+    "aspect": "camera",
+    "display": "Camera",
+    "product_key": "B",
+    "sentiment": "positive",
+    "size": 3,
+    "independent_count": 3,
+    "representative_id": "C2",
+    "member_ids": [
+     "C2",
+     "C11",
+     "C12"
+    ],
+    "languages": {
+     "en": 1,
+     "mixed": 1,
+     "hinglish": 1
+    }
+   },
+   {
+    "key": "A:heating:negative:0",
+    "aspect": "heating",
+    "display": "Heating / thermals",
+    "product_key": "A",
+    "sentiment": "negative",
+    "size": 3,
+    "independent_count": 3,
+    "representative_id": "C6",
+    "member_ids": [
+     "C6",
+     "C14",
+     "C19"
+    ],
+    "languages": {
+     "en": 1,
+     "hinglish": 1,
+     "mixed": 1
+    }
+   },
+   {
+    "key": "A:camera:positive:0",
+    "aspect": "camera",
+    "display": "Camera",
+    "product_key": "A",
+    "sentiment": "positive",
+    "size": 2,
+    "independent_count": 2,
+    "representative_id": "C2",
+    "member_ids": [
+     "C2",
+     "C8"
+    ],
+    "languages": {
+     "en": 1,
+     "mixed": 1
+    }
+   },
+   {
+    "key": "B:software:mixed:0",
+    "aspect": "software",
+    "display": "Software / updates",
+    "product_key": "B",
+    "sentiment": "mixed",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C1",
+    "member_ids": [
+     "C1"
+    ],
+    "languages": {
+     "en": 1
+    }
+   },
+   {
+    "key": "-:software:negative:0",
+    "aspect": "software",
+    "display": "Software / updates",
+    "product_key": null,
+    "sentiment": "negative",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C3",
+    "member_ids": [
+     "C3"
+    ],
+    "languages": {
+     "hinglish": 1
+    }
+   },
+   {
+    "key": "B:software:negative:0",
+    "aspect": "software",
+    "display": "Software / updates",
+    "product_key": "B",
+    "sentiment": "negative",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C15",
+    "member_ids": [
+     "C15"
+    ],
+    "languages": {
+     "en": 1
+    }
+   },
+   {
+    "key": "-:battery:positive:0",
+    "aspect": "battery",
+    "display": "Battery",
+    "product_key": null,
+    "sentiment": "positive",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C25",
+    "member_ids": [
+     "C25"
+    ],
+    "languages": {
+     "hi": 1
+    }
+   },
+   {
+    "key": "B:battery:positive:0",
+    "aspect": "battery",
+    "display": "Battery",
+    "product_key": "B",
+    "sentiment": "positive",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C10",
+    "member_ids": [
+     "C10"
+    ],
+    "languages": {
+     "mixed": 1
+    }
+   },
+   {
+    "key": "A:charging:positive:0",
+    "aspect": "charging",
+    "display": "Charging",
+    "product_key": "A",
+    "sentiment": "positive",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C8",
+    "member_ids": [
+     "C8"
+    ],
+    "languages": {
+     "mixed": 1
+    }
+   },
+   {
+    "key": "-:performance:positive:0",
+    "aspect": "performance",
+    "display": "Performance",
+    "product_key": null,
+    "sentiment": "positive",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C7",
+    "member_ids": [
+     "C7"
+    ],
+    "languages": {
+     "en": 1
+    }
+   },
+   {
+    "key": "-:build:negative:0",
+    "aspect": "build",
+    "display": "Build quality",
+    "product_key": null,
+    "sentiment": "negative",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C7",
+    "member_ids": [
+     "C7"
+    ],
+    "languages": {
+     "en": 1
+    }
+   },
+   {
+    "key": "A:charging:negative:0",
+    "aspect": "charging",
+    "display": "Charging",
+    "product_key": "A",
+    "sentiment": "negative",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C5",
+    "member_ids": [
+     "C5"
+    ],
+    "languages": {
+     "mixed": 1
+    }
+   }
+  ],
+  "limitations": [
+   {
+    "code": "sample_size",
+    "message": "40 comments aur replies analyse kiye gaye (YouTube ke hisaab se lagbhag 40 mein se).",
+    "message_en": "40 comments and replies were analysed out of about 40 reported by YouTube."
+   },
+   {
+    "code": "code_mixing",
+    "message": "Hinglish aur code-mixed text lexicon aur multilingual embeddings se samjha jata hai; sarcasm aur slang galat padhe ja sakte hain.",
+    "message_en": "Hinglish and code-mixed text is handled with lexicons and multilingual embeddings; sarcasm and slang can be misread."
+   },
+   {
+    "code": "selection_bias",
+    "message": "YouTube par comment karne wale saare buyers ko represent nahi karte. Numbers sirf available comments ke baare mein hain.",
+    "message_en": "YouTube commenters are a self-selected audience (fans, critics, people with problems) and do not represent all buyers. Counts describe the available comments only."
+   },
+   {
+    "code": "sponsored",
+    "message": "Video mein sponsorship ya paid promotion disclose hai; reviewer ki raay influence ho sakti hai.",
+    "message_en": "The video discloses sponsorship or paid promotion; the reviewer's perspective may be influenced."
+   },
+   {
+    "code": "affiliate",
+    "message": "Description mein affiliate links hain; inhe kisi claim ka evidence nahi maana gaya.",
+    "message_en": "The description contains affiliate links; they are not treated as evidence for any product claim."
+   },
+   {
+    "code": "product_assignment",
+    "message": "Kuch relevant comments mein kisi specific product ka naam nahi tha, isliye unhe kisi product ko assign nahi kiya gaya.",
+    "message_en": "11 relevant comment(s) did not name a specific product and were not assigned to either product."
+   },
+   {
+    "code": "api",
+    "message": "Data YouTube Data API se hai (sirf public comments); deleted ya review mein ruke comments shamil nahi hain.",
+    "message_en": "Data comes from the YouTube Data API (public comments only); deleted, held-for-review and very new comments are not included."
+   }
+  ],
+  "evidence": {
+   "C1": {
+    "key": "C1",
+    "source": "comment",
+    "text": "Pulse 9 owner, 2 months in. \"No ads\" was true at launch. After the 2.1 update I get 'recommended apps' notifications from the Nimbus store and ads inside the file manager. You can turn most of it off, but it's buried 4 menus deep.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c007",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 189,
+    "reply_count": 1,
+    "product_keys": [
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "software",
+      "sentiment": "mixed"
+     }
+    ],
+    "cluster_key": "B:software:mixed:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": 60.0,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C10": {
+    "key": "C10",
+    "source": "comment",
+    "text": "Battery के मामले में Pulse 9 best है, मेरी wife के phone में पूरे दिन gaming के बाद भी 30% बचता है",
+    "translated_text": null,
+    "language": "mixed",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c015",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 26,
+    "reply_count": 0,
+    "product_keys": [
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "performance",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": "B:battery:positive:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_praise"
+    }
+   },
+   "C11": {
+    "key": "C11",
+    "source": "comment",
+    "text": "मेरे Pulse 9 का camera daylight में कमाल है, 108MP mode में zoom करके भी details clear हैं",
+    "translated_text": null,
+    "language": "mixed",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c005",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 33,
+    "reply_count": 0,
+    "product_keys": [
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": "B:camera:positive:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_praise"
+    }
+   },
+   "C12": {
+    "key": "C12",
+    "source": "comment",
+    "text": "Pulse 9 user hu, camera bilkul mast hai bhai. review me thoda unfair dikhaya",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c003",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 39,
+    "reply_count": 0,
+    "product_keys": [
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": "B:camera:positive:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": true,
+     "duplicate": false,
+     "comment_type": "product_praise"
+    }
+   },
+   "C13": {
+    "key": "C13",
+    "source": "comment",
+    "text": "My Pulse 9 battery is unreal. Two days on a single charge with light use, ~8.5h SOT on heavy days.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c012",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 98,
+    "reply_count": 0,
+    "product_keys": [
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "charging",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "feature_discussion"
+    }
+   },
+   "C14": {
+    "key": "C14",
+    "source": "comment",
+    "text": "edge 9 lambi gaming me garam hota hai, main cover hata ke khelta hu",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c020",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 18,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "heating",
+      "sentiment": "negative"
+     },
+     {
+      "aspect": "performance",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": "A:heating:negative:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "comparison"
+    }
+   },
+   "C15": {
+    "key": "C15",
+    "source": "comment",
+    "text": "That's disappointing, clean software was the main reason I was leaning towards the Pulse. Might hold off now.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c011",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 12,
+    "reply_count": 0,
+    "product_keys": [
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "software",
+      "sentiment": "negative"
+     }
+    ],
+    "cluster_key": "B:software:negative:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": true,
+     "duplicate": false,
+     "comment_type": "product_criticism"
+    }
+   },
+   "C16": {
+    "key": "C16",
+    "source": "comment",
+    "text": "mera pulse 9 hai, basement me bhi signal aata hai. edge ka pata nahi",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c034",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 8,
+    "reply_count": 0,
+    "product_keys": [
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "connectivity",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": true,
+     "duplicate": false,
+     "comment_type": "comparison"
+    }
+   },
+   "C19": {
+    "key": "C19",
+    "source": "comment",
+    "text": "Edge 9 heating करता है, ये बात आपने सही बताई",
+    "translated_text": null,
+    "language": "mixed",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c021",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 11,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "heating",
+      "sentiment": "negative"
+     }
+    ],
+    "cluster_key": "A:heating:negative:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "comparison"
+    }
+   },
+   "C2": {
+    "key": "C2",
+    "source": "comment",
+    "text": "I own the Pulse 9 and honestly the camera is way better than this video makes it look. The 108MP shots have more detail than my friend's Edge 9 and the colours look fine on my unit. Feels like the sponsor is showing here 👀",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c001",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 412,
+    "reply_count": 3,
+    "product_keys": [
+     "A",
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "design",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": "A:camera:positive:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C24": {
+    "key": "C24",
+    "source": "comment",
+    "text": "मेरे पास पल्स 9 है, इसकी फ़ोटो में डिटेल बहुत ज़्यादा आती है, मुझे तो एज 9 से बेहतर लगा",
+    "translated_text": null,
+    "language": "hi",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c004",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 28,
+    "reply_count": 0,
+    "product_keys": [
+     "A",
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": true,
+     "duplicate": false,
+     "comment_type": "comparison"
+    }
+   },
+   "C25": {
+    "key": "C25",
+    "source": "comment",
+    "text": "पल्स 9 की बैटरी के बारे में सबसे अच्छा सुना है, 6000 एमएएच काफ़ी है",
+    "translated_text": null,
+    "language": "hi",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c014",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 15,
+    "reply_count": 0,
+    "product_keys": [],
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": "-:battery:positive:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_praise"
+    }
+   },
+   "C3": {
+    "key": "C3",
+    "source": "comment",
+    "text": "NimbusOS clean bola tha, update ke baad mere phone me notification me roz ads aa rahe hai 😒",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c008",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 64,
+    "reply_count": 0,
+    "product_keys": [],
+    "aspects": [
+     {
+      "aspect": "software",
+      "sentiment": "negative"
+     }
+    ],
+    "cluster_key": "-:software:negative:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C4": {
+    "key": "C4",
+    "source": "comment",
+    "text": "Edge 9 for gaming, no contest. Mine held 90fps in Battle Arena for a full hour.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c016",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 77,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "performance",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C5": {
+    "key": "C5",
+    "source": "comment",
+    "text": "Edge 9 की 90W charging के बाद slow charging वाले phone use करना मुश्किल है 😅 मेरा 30 min में full हो जाता है",
+    "translated_text": null,
+    "language": "mixed",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c035",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 29,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "charging",
+      "sentiment": "negative"
+     }
+    ],
+    "cluster_key": "A:charging:negative:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "comparison"
+    }
+   },
+   "C6": {
+    "key": "C6",
+    "source": "comment",
+    "text": "My Edge 9 does get warm after 30-40 mins of gaming like he said, but it never throttled for me.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c019",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 34,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "heating",
+      "sentiment": "negative"
+     },
+     {
+      "aspect": "performance",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": "A:heating:negative:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "comparison"
+    }
+   },
+   "C7": {
+    "key": "C7",
+    "source": "comment",
+    "text": "I had both for a week (returned the Edge). Edge: better gaming, faster charging, louder speakers, but runs warmer. Pulse: battery is in another league and honestly I preferred its photos for social media, punchier colours. The plastic frame does feel cheap though. Kept the Pulse.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c029",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 13,
+    "reply_count": 0,
+    "product_keys": [],
+    "aspects": [
+     {
+      "aspect": "performance",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "charging",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "audio",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "battery",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "camera",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "design",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "build",
+      "sentiment": "negative"
+     }
+    ],
+    "cluster_key": "-:performance:positive:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "comparison"
+    }
+   },
+   "C8": {
+    "key": "C8",
+    "source": "comment",
+    "text": "दो हज़ार ज़्यादा देकर Edge 9 लेना worth है, charging और camera दोनों better हैं",
+    "translated_text": null,
+    "language": "mixed",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c028",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 36,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "charging",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "camera",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": "A:charging:positive:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "comparison"
+    }
+   },
+   "C9": {
+    "key": "C9",
+    "source": "comment",
+    "text": "Edge 9's 90W charging is the real hero, a 10 min top up gets me through half a day",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&lc=v6_c036",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 25,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "charging",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "comparison"
+    }
+   },
+   "D1": {
+    "key": "D1",
+    "source": "description",
+    "text": "6.7\" AMOLED 120Hz | Kestrel K8 | 12/256GB",
+    "translated_text": null,
+    "language": null,
+    "url": "https://www.youtube.com/watch?v=demoVideo06",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [],
+    "aspects": [
+     {
+      "aspect": "display",
+      "sentiment": "claim"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "description_fact": true,
+     "kind": "spec",
+     "sponsored_video": true,
+     "has_affiliate_links": true
+    }
+   },
+   "D2": {
+    "key": "D2",
+    "source": "description",
+    "text": "50MP OIS main + 12MP UW | 5000mAh, 90W",
+    "translated_text": null,
+    "language": null,
+    "url": "https://www.youtube.com/watch?v=demoVideo06",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "claim"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "description_fact": true,
+     "kind": "spec",
+     "sponsored_video": true,
+     "has_affiliate_links": true
+    }
+   },
+   "D3": {
+    "key": "D3",
+    "source": "description",
+    "text": "6.6\" AMOLED 120Hz | Helix H5 | 8/256GB",
+    "translated_text": null,
+    "language": null,
+    "url": "https://www.youtube.com/watch?v=demoVideo06",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [],
+    "aspects": [
+     {
+      "aspect": "display",
+      "sentiment": "claim"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "description_fact": true,
+     "kind": "spec",
+     "sponsored_video": true,
+     "has_affiliate_links": true
+    }
+   },
+   "D4": {
+    "key": "D4",
+    "source": "description",
+    "text": "108MP main + 8MP UW | 6000mAh, 45W",
+    "translated_text": null,
+    "language": null,
+    "url": "https://www.youtube.com/watch?v=demoVideo06",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [],
+    "aspects": [],
+    "cluster_key": null,
+    "flags": {
+     "description_fact": true,
+     "kind": "spec",
+     "sponsored_video": true,
+     "has_affiliate_links": true
+    }
+   },
+   "T10": {
+    "key": "T10",
+    "source": "transcript",
+    "text": "Video me dono 4K 60 record karte hai, lekin mujhe Edge 9 ka stabilization thoda behtar laga. Overall camera ke liye mera vote Edge 9 ko.",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=510s",
+    "start_time": 510.0,
+    "end_time": 565.0,
+    "timestamp": "8:30",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T11": {
+    "key": "T11",
+    "source": "transcript",
+    "text": "Software me Nimbus ka NimbusOS bahut clean hai, koi ads nahi, koi bloatware nahi. Veltra ke UI me kuch preinstalled apps hai, jo aap hata sakte hai.",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=565s",
+    "start_time": 565.0,
+    "end_time": 620.0,
+    "timestamp": "9:25",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A",
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "software",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T12": {
+    "key": "T12",
+    "source": "transcript",
+    "text": "Updates ke maamle me Nimbus 4 saal ke OS updates ka promise karta hai, aur Veltra sirf 3 saal.",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=620s",
+    "start_time": 620.0,
+    "end_time": 665.0,
+    "timestamp": "10:20",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A",
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "software",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T13": {
+    "key": "T13",
+    "source": "transcript",
+    "text": "Speakers me Edge 9 ke stereo speakers zyada loud hai. Pulse 9 ke speakers theek-thaak hai.",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=665s",
+    "start_time": 665.0,
+    "end_time": 710.0,
+    "timestamp": "11:05",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A",
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "audio",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T14": {
+    "key": "T14",
+    "source": "transcript",
+    "text": "Price ki baat karein toh Edge 9 34,999 ka hai aur Pulse 9 32,999 ka. Bas do hazaar ka fark hai.",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=710s",
+    "start_time": 710.0,
+    "end_time": 760.0,
+    "timestamp": "11:50",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A",
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "price",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T15": {
+    "key": "T15",
+    "source": "transcript",
+    "text": "Toh verdict: agar aapko camera aur gaming chahiye toh Veltra Edge 9 lijiye. Agar battery aur clean software aapki priority hai, toh Nimbus Pulse 9 better choice hai.",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=760s",
+    "start_time": 760.0,
+    "end_time": 830.0,
+    "timestamp": "12:40",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A",
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "performance",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "battery",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "software",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T2": {
+    "key": "T2",
+    "source": "transcript",
+    "text": "Design me Veltra Edge 9 ka glass back aur metal frame zyada premium lagta hai. Nimbus Pulse 9 me plastic frame hai, jo halka toh hai lekin thoda sasta feel deta hai.",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=22s",
+    "start_time": 22.0,
+    "end_time": 75.0,
+    "timestamp": "0:22",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A",
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "build",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "design",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "price",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T3": {
+    "key": "T3",
+    "source": "transcript",
+    "text": "Display dono ka AMOLED hai, 120 hertz. Edge 9 dhoop me thoda zyada bright hai, lekin Pulse 9 ke colours bhi kaafi acche hai. Yahan dono ko barabar number.",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=75s",
+    "start_time": 75.0,
+    "end_time": 130.0,
+    "timestamp": "1:15",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A",
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "display",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "design",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T4": {
+    "key": "T4",
+    "source": "transcript",
+    "text": "Performance me Edge 9 aage hai. Isme Kestrel K8 chipset hai, aur heavy gaming me 90 fps tak stable milta hai. Pulse 9 ka Helix H5 daily use me smooth hai, but gaming me frame drops dikhte hai.",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=130s",
+    "start_time": 130.0,
+    "end_time": 200.0,
+    "timestamp": "2:10",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A",
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "performance",
+      "sentiment": "mixed"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T5": {
+    "key": "T5",
+    "source": "transcript",
+    "text": "Heating ki baat karein toh Edge 9 lambi gaming me thoda garam hota hai, jabki Pulse 9 normal rehta hai.",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=200s",
+    "start_time": 200.0,
+    "end_time": 255.0,
+    "timestamp": "3:20",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A",
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "heating",
+      "sentiment": "negative"
+     },
+     {
+      "aspect": "performance",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T6": {
+    "key": "T6",
+    "source": "transcript",
+    "text": "Battery me Pulse 9 ka koi muqabla nahi. 6000 mAh ki battery hai aur mujhe aaram se 8 ghante screen on time mila. Edge 9 ki 5000 mAh battery bhi theek hai, normal use me pura din nikal deti hai.",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=255s",
+    "start_time": 255.0,
+    "end_time": 325.0,
+    "timestamp": "4:15",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A",
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T7": {
+    "key": "T7",
+    "source": "transcript",
+    "text": "Charging me Edge 9 aage hai — 90 watt, aur 30 minute me full. Pulse 9 me 45 watt hai, full hone me lagbhag ek ghanta lagta hai.",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=325s",
+    "start_time": 325.0,
+    "end_time": 370.0,
+    "timestamp": "5:25",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A",
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "charging",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T8": {
+    "key": "T8",
+    "source": "transcript",
+    "text": "Ab camera. Edge 9 ka 50 megapixel main sensor natural colours deta hai, aur dynamic range bahut accha hai. Pulse 9 ki photos zyada saturated aur over-sharpened lagti hai, khaaskar skin tones me.",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=370s",
+    "start_time": 370.0,
+    "end_time": 450.0,
+    "timestamp": "6:10",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A",
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "connectivity",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "design",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T9": {
+    "key": "T9",
+    "source": "transcript",
+    "text": "Low light me bhi Edge 9 jeet jata hai, night mode me details zyada bachti hai. Pulse 9 ki night photos me noise dikhta hai.",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo06&t=450s",
+    "start_time": 450.0,
+    "end_time": 510.0,
+    "timestamp": "7:30",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A",
+     "B"
+    ],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "design",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   }
+  },
+  "generation": {
+   "method": "extractive",
+   "provider": null,
+   "model": null,
+   "prompt_version": "summary-v1",
+   "fallback_sections": [],
+   "note": null,
+   "generation_ms": 19.4
+  }
+ }
+}

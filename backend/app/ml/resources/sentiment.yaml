@@ -1,0 +1,483 @@
+# Multilingual opinion lexicon for clause-level aspect sentiment (English / romanised Hindi / Hindi).
+# Scores are in [-1, 1]. Phrases are matched before single words (longest match wins).
+# Romanised Hindi entries use the canonical spellings from app/ml/text.py::HINGLISH_CANON.
+
+words:
+  # ---------- English positive ----------
+  good: 0.6
+  great: 0.8
+  excellent: 1.0
+  amazing: 0.9
+  awesome: 0.9
+  fantastic: 0.9
+  superb: 0.9
+  outstanding: 1.0
+  best: 0.9
+  better: 0.4
+  love: 0.8
+  loved: 0.8
+  loving: 0.7
+  loves: 0.7
+  nice: 0.5
+  decent: 0.35
+  fine: 0.2
+  okay: 0.1
+  ok: 0.1
+  solid: 0.5
+  impressive: 0.7
+  impressed: 0.7
+  smooth: 0.6
+  snappy: 0.6
+  bright: 0.4
+  crisp: 0.6
+  sharp: 0.5
+  vibrant: 0.6
+  clear: 0.5
+  premium: 0.5
+  sturdy: 0.5
+  reliable: 0.6
+  comfortable: 0.6
+  recommend: 0.6
+  recommended: 0.6
+  perfect: 0.9
+  beautiful: 0.7
+  gorgeous: 0.8
+  stunning: 0.8
+  brilliant: 0.8
+  incredible: 0.8
+  beast: 0.7
+  happy: 0.6
+  satisfied: 0.6
+  satisfying: 0.6
+  efficient: 0.5
+  accurate: 0.5
+  punchy: 0.5
+  rich: 0.4
+  balanced: 0.4
+  responsive: 0.6
+  flawless: 0.9
+  stable: 0.5
+  lightweight: 0.4
+  improved: 0.5
+  affordable: 0.5
+  lasts: 0.4
+  lasting: 0.4
+  worth: 0.6
+  powerful: 0.6
+  effective: 0.5
+  quiet: 0.5
+  silent: 0.4
+  durable: 0.6
+  convenient: 0.5
+  useful: 0.5
+  helpful: 0.4
+  fluid: 0.5
+  immersive: 0.6
+  detailed: 0.4
+  natural: 0.3
+  sleek: 0.5
+  elegant: 0.5
+  fast: 0.4
+  quick: 0.4
+  cool: 0.3
+  wow: 0.6
+  mindblowing: 0.9
+  unbeatable: 0.8
+  goated: 0.8
+  insane: 0.6
+  lifesaver: 0.8
+  rocket: 0.6
+  stellar: 0.8
+  fire: 0.0
+
+  # ---------- English negative ----------
+  bad: -0.7
+  worst: -1.0
+  terrible: -0.9
+  horrible: -0.9
+  awful: -0.9
+  poor: -0.7
+  pathetic: -0.9
+  disappointing: -0.8
+  disappointed: -0.8
+  disappointment: -0.8
+  useless: -0.9
+  waste: -0.8
+  trash: -0.9
+  garbage: -0.9
+  rubbish: -0.8
+  mediocre: -0.4
+  meh: -0.4
+  overpriced: -0.7
+  expensive: -0.4
+  costly: -0.4
+  slow: -0.6
+  sluggish: -0.6
+  laggy: -0.7
+  buggy: -0.7
+  issue: -0.5
+  issues: -0.5
+  problem: -0.6
+  problems: -0.6
+  problematic: -0.6
+  defective: -0.8
+  faulty: -0.8
+  broken: -0.8
+  broke: -0.7
+  cracked: -0.6
+  scratches: -0.4
+  flimsy: -0.6
+  fragile: -0.5
+  dim: -0.5
+  blurry: -0.6
+  grainy: -0.5
+  noisy: -0.6
+  muddy: -0.5
+  weak: -0.5
+  dull: -0.4
+  drains: -0.6
+  drain: -0.5
+  draining: -0.6
+  dies: -0.6
+  died: -0.6
+  dead: -0.7
+  overheats: -0.8
+  overheating: -0.7
+  uncomfortable: -0.6
+  hurts: -0.6
+  painful: -0.6
+  annoying: -0.6
+  irritating: -0.6
+  regret: -0.8
+  avoid: -0.7
+  returned: -0.5
+  refund: -0.4
+  scam: -0.9
+  fake: -0.6
+  unreliable: -0.7
+  unstable: -0.5
+  lacking: -0.4
+  lacks: -0.4
+  sucks: -0.8
+  hate: -0.8
+  worse: -0.6
+  crash: -0.6
+  crashes: -0.7
+  crashing: -0.7
+  freezes: -0.6
+  stutters: -0.6
+  throttles: -0.6
+  degraded: -0.6
+  worthless: -0.9
+  underwhelming: -0.6
+  inconsistent: -0.5
+  delayed: -0.4
+  damaged: -0.7
+  overrated: -0.6
+  lag: -0.6
+  lags: -0.6
+  hang: -0.6
+  hangs: -0.6
+  bloated: -0.5
+  heavy: -0.3
+  bulky: -0.4
+  failed: -0.6
+  fails: -0.6
+  disconnects: -0.6
+  washed: -0.3
+  outdated: -0.5
+  ugly: -0.6
+  harsh: -0.5
+  tinny: -0.5
+  distorted: -0.6
+  ridiculous: -0.6
+  absurd: -0.6
+  nightmare: -0.8
+  headache: -0.6
+  distortion: -0.5
+  dropped: -0.5
+  drop: -0.3
+  dropping: -0.5
+  reduced: -0.4
+  decreased: -0.4
+  deteriorated: -0.6
+  degrades: -0.5
+  degradation: -0.5
+  worsened: -0.6
+  disappoints: -0.7
+  complaint: -0.4
+  complaints: -0.4
+  glitch: -0.5
+  glitches: -0.5
+  glitchy: -0.6
+  stopped: -0.5
+  smudgy: -0.5
+  smeary: -0.6
+  smeared: -0.5
+  mess: -0.6
+  messy: -0.5
+  blur: -0.5
+  blurred: -0.5
+  washed-out: -0.4
+  oversharpened: -0.4
+  oversaturated: -0.3
+  helps: 0.2
+
+  # ---------- romanised Hindi (canonical spellings) ----------
+  achha: 0.6
+  achhi: 0.6
+  achhe: 0.6
+  badhiya: 0.8
+  mast: 0.8
+  zabardast: 0.9
+  shandar: 0.9
+  kamal: 0.8
+  jhakkas: 0.8
+  lajawab: 0.9
+  bindaas: 0.6
+  sahi: 0.4
+  theek: 0.15
+  vasool: 0.6
+  maza: 0.6
+  mazaa: 0.6
+  pasand: 0.6
+  khush: 0.6
+  damdaar: 0.8
+  tagda: 0.7
+  tagdi: 0.7
+  sasta: 0.4
+  sasti: 0.4
+  chalti: 0.3
+  chalta: 0.3
+  chalegi: 0.3
+  chalega: 0.3
+  tez: 0.4
+  bekar: -0.8
+  bakwas: -0.9
+  ghatiya: -0.9
+  kharab: -0.7
+  bura: -0.6
+  buri: -0.6
+  faltu: -0.7
+  mehenga: -0.5
+  mehengi: -0.5
+  dikkat: -0.5
+  pareshani: -0.5
+  samasya: -0.5
+  dhokha: -0.8
+  loot: -0.6
+  atakta: -0.6
+  atakti: -0.6
+  kamzor: -0.5
+  dheema: -0.5
+  dheemi: -0.5
+  bekaar: -0.8
+  dhundhli: -0.5
+  dhundla: -0.5
+
+  # ---------- Hindi (Devanagari) ----------
+  अच्छा: 0.6
+  अच्छी: 0.6
+  अच्छे: 0.6
+  बढ़िया: 0.8
+  बढ़िया: 0.8
+  बेहतरीन: 0.9
+  शानदार: 0.9
+  जबरदस्त: 0.9
+  ज़बरदस्त: 0.9
+  मस्त: 0.8
+  कमाल: 0.8
+  सही: 0.4
+  ठीक: 0.15
+  बेस्ट: 0.9
+  पसंद: 0.6
+  सस्ता: 0.4
+  उत्तम: 0.8
+  उम्दा: 0.8
+  लाजवाब: 0.9
+  दमदार: 0.8
+  तेज़: 0.4
+  तेज: 0.4
+  खुश: 0.6
+  बेकार: -0.8
+  बकवास: -0.9
+  घटिया: -0.9
+  खराब: -0.7
+  ख़राब: -0.7
+  बुरा: -0.6
+  बुरी: -0.6
+  महंगा: -0.5
+  महँगा: -0.5
+  दिक्कत: -0.5
+  समस्या: -0.5
+  परेशानी: -0.5
+  धीमा: -0.5
+  कमजोर: -0.5
+  कमज़ोर: -0.5
+  निराश: -0.8
+  फालतू: -0.7
+  धोखा: -0.8
+  धुंधली: -0.5
+  धुंधला: -0.5
+
+phrases:
+  value for money: 0.7
+  worth it: 0.7
+  worth the money: 0.8
+  worth every penny: 0.9
+  waste of money: -0.9
+  paisa vasool: 0.8
+  go for it: 0.6
+  must buy: 0.8
+  dont buy: -0.8
+  don't buy: -0.8
+  do not buy: -0.8
+  stay away: -0.8
+  not recommended: -0.7
+  highly recommend: 0.9
+  lasts all day: 0.7
+  lasts a full day: 0.7
+  lasts the whole day: 0.7
+  full day: 0.5
+  whole day: 0.5
+  din bhar: 0.5
+  pura din: 0.5
+  दिन भर: 0.5
+  drains fast: -0.8
+  drains quickly: -0.8
+  drain fast: -0.8
+  drain hoti: -0.6
+  drain ho jati: -0.7
+  drains too fast: -0.9
+  goes down fast: -0.7
+  drops fast: -0.7
+  dies before: -0.7
+  dies by: -0.6
+  jaldi khatam: -0.7
+  charge khatam: -0.5
+  जल्दी खत्म: -0.7
+  heats up: -0.6
+  gets hot: -0.6
+  top notch: 0.8
+  top-notch: 0.8
+  no complaints: 0.6
+  no issues: 0.6
+  not bad: 0.35
+  not good: -0.5
+  not great: -0.4
+  could be better: -0.3
+  so so: -0.2
+  just okay: -0.1
+  just ok: -0.1
+  different story: -0.4
+  oil painting: -0.4
+  deal breaker: -0.7
+  not a deal breaker: 0.1
+  theek thaak: 0.1
+  pasand aaya: 0.7
+  pasand aayi: 0.7
+  next level: 0.8
+  game changer: 0.8
+  value for money hai: 0.7
+  bilkul bekar: -1.0
+  time pass: -0.2
+  kaam chalau: -0.1
+  hang hota: -0.6
+  hang hone: -0.6
+  lag karta: -0.6
+  lag hota: -0.6
+  stopped working: -0.9
+  stop working: -0.8
+  band ho gaya: -0.8
+  kharab ho gaya: -0.9
+  kharab ho gayi: -0.9
+  dead on arrival: -1.0
+  poor quality: -0.8
+  build quality is cheap: -0.6
+  feels cheap: -0.6
+  looks cheap: -0.5
+
+negators_pre: [not, "no", never, "n't", dont, "don't", doesnt, "doesn't", didnt, "didn't", isnt, "isn't", wasnt, "wasn't", arent, "aren't", wont, "won't", cant, "can't", cannot, couldnt, "couldn't", shouldnt, "shouldn't", wouldnt, "wouldn't", hardly, barely, without, nothing, none, neither, nor, zero, nahi, na, mat, bina, नहीं, ना, न, मत, बिना]
+negators_post: [nahi, na, नहीं, ना, न, nahi hai, nahi hota, nahi hoti]
+
+intensifiers:
+  very: 1.4
+  really: 1.3
+  so: 1.3
+  too: 1.3
+  extremely: 1.6
+  super: 1.4
+  highly: 1.3
+  quite: 1.1
+  pretty: 1.1
+  absolutely: 1.5
+  totally: 1.4
+  insanely: 1.5
+  incredibly: 1.5
+  seriously: 1.3
+  damn: 1.3
+  significantly: 1.3
+  drastically: 1.4
+  noticeably: 1.2
+  bahut: 1.4
+  kaafi: 1.2
+  ekdum: 1.4
+  bilkul: 1.4
+  zyada: 1.3
+  itna: 1.2
+  itni: 1.2
+  sabse: 1.4
+  बहुत: 1.4
+  काफी: 1.2
+  एकदम: 1.4
+  बिल्कुल: 1.4
+  ज़्यादा: 1.3
+  ज्यादा: 1.3
+  सबसे: 1.4
+
+diminishers:
+  slightly: 0.6
+  bit: 0.7
+  little: 0.7
+  somewhat: 0.7
+  kinda: 0.7
+  fairly: 0.8
+  thoda: 0.6
+  thodi: 0.6
+  thode: 0.6
+  halka: 0.6
+  thoda sa: 0.6
+  थोड़ा: 0.6
+  थोड़ी: 0.6
+
+# Quantity words that modulate "problem" aspects (heating, lag, noise ...):
+# low -> the problem is small (positive), high -> the problem is large (more negative).
+quantity_low: [low, less, lesser, minimal, minor, kam, negligible, rarely, कम, controlled, under control, manageable]
+quantity_high: [high, more, lot, lots, much, excessive, extreme, severe, zyada, bahut, ज़्यादा, ज्यादा, बहुत, serious, major, heavily, heavy]
+
+# Polarity that depends on the aspect the word is attached to. "default" applies otherwise.
+contextual:
+  high:     {price: -0.5, heating: -0.6, thermals: -0.6, noise: -0.6, water_usage: -0.5, power_consumption: -0.5, energy_efficiency: -0.5, default: 0.3}
+  low:      {price: 0.5, heating: 0.5, thermals: 0.5, noise: 0.5, water_usage: 0.5, power_consumption: 0.5, energy_efficiency: 0.5, battery: -0.5, performance: -0.5, display: -0.4, sound: -0.4, audio: -0.4, bass: -0.4, default: -0.2}
+  cheap:    {price: 0.4, value: 0.4, build: -0.6, design: -0.5, quality: -0.6, default: -0.3}
+  sasta:    {price: 0.5, build: -0.4, quality: -0.5, default: 0.3}
+  heavy:    {portability: -0.5, comfort: -0.5, design: -0.4, bass: 0.3, default: -0.2}
+  light:    {portability: 0.5, comfort: 0.5, design: 0.3, default: 0.0}
+  loud:     {audio: 0.4, sound: 0.4, noise: -0.6, thermals: -0.5, default: 0.0}
+  long:     {battery: 0.5, default: 0.1}
+  short:    {battery: -0.5, default: -0.2}
+  big:      {display: 0.3, capacity: 0.3, battery: 0.3, design: -0.2, portability: -0.3, default: 0.0}
+  small:    {capacity: -0.3, battery: -0.3, display: -0.2, portability: 0.3, design: 0.2, default: 0.0}
+  thin:     {design: 0.4, portability: 0.4, sound: -0.3, default: 0.1}
+  fast:     {charging: 0.6, performance: 0.6, cpu: 0.5, autofocus: 0.5, battery: -0.4, default: 0.4}
+  quick:    {charging: 0.6, performance: 0.5, battery: -0.4, default: 0.4}
+  slow:     {default: -0.6}
+  warm:     {sound: 0.2, default: -0.3}
+  soft:     {camera: -0.4, image_quality: -0.4, comfort: 0.4, keyboard: 0.2, default: 0.0}
+  kam:      {price: 0.5, heating: 0.5, thermals: 0.5, noise: 0.5, water_usage: 0.5, battery: -0.5, performance: -0.5, default: -0.2}
+  zyada:    {price: -0.5, heating: -0.5, battery: 0.3, default: 0.0}
+  lot:      {price: -0.4, default: 0.0}
+
+question_words: [what, which, who, how, why, when, where, is, are, does, do, did, can, could, should, will, would, any, anyone, kya, kaisa, kaisi, kaise, kitna, kitni, kitne, kab, kaun, kon, konsa, kaunsa, kyun, क्या, कैसा, कैसी, कितना, कितनी, कौन, कब, क्यों]
+pronouns: [it, its, "it's", this, that, ye, yeh, yah, wo, woh, isme, iska, iski, isse, iske, उसका, इसका, इसकी, ये, यह, वो]
+coordinators: [and, aur, or, ya, "&", "+", n, also, bhi, और, या, the, its, both, plus]

@@ -1,0 +1,70 @@
+{
+ "job_id": "4d0fd8df-fd18-4375-95f9-25d44feadc17",
+ "video_id": "demoVideo01",
+ "job_type": "analyze",
+ "status": "queued",
+ "stage": "queued",
+ "stage_label": "Queued",
+ "progress": 0.0,
+ "stages": [
+  {
+   "key": "extract_video_info",
+   "label": "Extracting video information",
+   "state": "pending"
+  },
+  {
+   "key": "fetch_transcript",
+   "label": "Fetching transcript",
+   "state": "pending"
+  },
+  {
+   "key": "fetch_comments",
+   "label": "Fetching comments",
+   "state": "pending"
+  },
+  {
+   "key": "detect_language",
+   "label": "Detecting languages",
+   "state": "pending"
+  },
+  {
+   "key": "identify_product",
+   "label": "Identifying the product",
+   "state": "pending"
+  },
+  {
+   "key": "find_relevant_comments",
+   "label": "Finding relevant comments",
+   "state": "pending"
+  },
+  {
+   "key": "extract_aspects",
+   "label": "Extracting aspects and sentiment",
+   "state": "pending"
+  },
+  {
+   "key": "cluster_opinions",
+   "label": "Clustering opinions",
+   "state": "pending"
+  },
+  {
+   "key": "detect_conflicts",
+   "label": "Detecting conflicts and building evidence",
+   "state": "pending"
+  },
+  {
+   "key": "generate_summary",
+   "label": "Generating summary",
+   "state": "pending"
+  },
+  {
+   "key": "complete",
+   "label": "Complete",
+   "state": "pending"
+  }
+ ],
+ "analysis_id": null,
+ "cached": false,
+ "error": null,
+ "warnings": []
+}

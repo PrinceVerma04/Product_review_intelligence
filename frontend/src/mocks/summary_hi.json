@@ -1,0 +1,3729 @@
+{
+ "analysis_id": "ce713657-6c51-49dc-995e-55bb0fd0884b",
+ "language": "hi",
+ "method": "extractive",
+ "created_at": "2026-10-03T17:43:20.810986",
+ "report": {
+  "schema_version": 1,
+  "language": "hi",
+  "disclaimer": "यह वीडियो और उसके कमेंट्स में मिली रिव्यूअर और कम्युनिटी की राय का सबूत-आधारित सारांश है। यह प्रोडक्ट पर अंतिम फ़ैसला नहीं है।",
+  "video": {
+   "id": "demoVideo01",
+   "title": "Zenvo X5 Pro Review After 2 Weeks: Battery Beast, But…",
+   "channel": "PixelBench Reviews",
+   "url": "https://www.youtube.com/watch?v=demoVideo01",
+   "thumbnail_url": null,
+   "duration_seconds": 778,
+   "published_at": "2026-07-03T00:00:00+00:00",
+   "view_count": null,
+   "like_count": null,
+   "comment_count": 38,
+   "has_paid_product_placement": null
+  },
+  "products": [
+   {
+    "key": "A",
+    "name": "Zenvo X5 Pro",
+    "brand": "Zenvo",
+    "model": "X5 Pro",
+    "category": "smartphone",
+    "confidence": 0.943,
+    "source": "detected"
+   }
+  ],
+  "needs_product_confirmation": false,
+  "category": "smartphone",
+  "quick_summary": [
+   {
+    "text": "यह Zenvo X5 Pro के बारे में रिव्यूअर के वीडियो और 31 प्रासंगिक कमेंट्स पर आधारित, सबूत-आधारित सारांश है।",
+    "evidence_ids": [
+     "T2",
+     "C1"
+    ],
+    "aspect": null
+   },
+   {
+    "text": "सबसे ज़्यादा सराहे गए पहलू: बैटरी, चार्जिंग और डिस्प्ले।",
+    "evidence_ids": [
+     "C1",
+     "C9",
+     "C5"
+    ],
+    "aspect": null
+   },
+   {
+    "text": "सबसे ज़्यादा बताई गई समस्याएँ: कैमरा, सॉफ्टवेयर और हीटिंग।",
+    "evidence_ids": [
+     "C6",
+     "C3",
+     "C1"
+    ],
+    "aspect": null
+   },
+   {
+    "text": "कैमरा, हीटिंग और सॉफ्टवेयर पर रिव्यूअर और कमेंट्स की राय अलग है; दोनों पक्ष नीचे दिखाए गए हैं।",
+    "evidence_ids": [
+     "T8",
+     "C6",
+     "T5",
+     "C1",
+     "D7",
+     "C3"
+    ],
+    "aspect": null
+   }
+  ],
+  "key_positives": [
+   {
+    "text": "बैटरी: 7 स्वतंत्र कमेंट्स में से 6 सकारात्मक हैं; रिव्यूअर भी सकारात्मक है",
+    "evidence_ids": [
+     "C1",
+     "C2",
+     "C4",
+     "T14"
+    ],
+    "aspect": "battery",
+    "product_key": "A",
+    "source_type": "combined"
+   },
+   {
+    "text": "चार्जिंग: 3 स्वतंत्र कमेंट्स में से 3 सकारात्मक हैं; रिव्यूअर भी सकारात्मक है",
+    "evidence_ids": [
+     "C9",
+     "C10",
+     "C25",
+     "T2"
+    ],
+    "aspect": "charging",
+    "product_key": "A",
+    "source_type": "combined"
+   },
+   {
+    "text": "डिस्प्ले: 2 स्वतंत्र कमेंट्स में से 2 सकारात्मक हैं",
+    "evidence_ids": [
+     "C5",
+     "C26"
+    ],
+    "aspect": "display",
+    "product_key": "A",
+    "source_type": "community"
+   },
+   {
+    "text": "डिज़ाइन: रिव्यूअर सकारात्मक है (कमेंट्स में कम प्रतिक्रिया)",
+    "evidence_ids": [
+     "T8",
+     "T3"
+    ],
+    "aspect": "design",
+    "product_key": "A",
+    "source_type": "reviewer"
+   },
+   {
+    "text": "बिल्ड क्वालिटी: रिव्यूअर सकारात्मक है (कमेंट्स में कम प्रतिक्रिया)",
+    "evidence_ids": [
+     "T2"
+    ],
+    "aspect": "build",
+    "product_key": "A",
+    "source_type": "reviewer"
+   }
+  ],
+  "key_negatives": [
+   {
+    "text": "कैमरा: 4 स्वतंत्र कमेंट्स में से 3 समस्याएँ बताते हैं, हालाँकि रिव्यूअर सकारात्मक है",
+    "evidence_ids": [
+     "C6",
+     "C17",
+     "C27"
+    ],
+    "aspect": "camera",
+    "product_key": "A",
+    "source_type": "community"
+   },
+   {
+    "text": "सॉफ्टवेयर: 3 स्वतंत्र कमेंट्स में से 3 समस्याएँ बताते हैं",
+    "evidence_ids": [
+     "C3",
+     "C13",
+     "C28"
+    ],
+    "aspect": "software",
+    "product_key": "A",
+    "source_type": "community"
+   },
+   {
+    "text": "हीटिंग: 6 स्वतंत्र कमेंट्स में से 4 समस्याएँ बताते हैं, हालाँकि रिव्यूअर सकारात्मक है",
+    "evidence_ids": [
+     "C1",
+     "C4",
+     "C7"
+    ],
+    "aspect": "heating",
+    "product_key": "A",
+    "source_type": "community"
+   }
+  ],
+  "aspects": [
+   {
+    "aspect": "camera",
+    "display": "कैमरा",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "negative",
+    "community_sentiment": "negative",
+    "community": {
+     "positive": 0,
+     "negative": 3,
+     "neutral": 2,
+     "mixed": 1,
+     "independent": 6,
+     "opinionated": 4,
+     "positive_share": 0.125,
+     "negative_share": 0.875,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 4,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 2,
+     "mixed": 1,
+     "net_score": 0.59
+    },
+    "agreement": "conflict",
+    "confidence": "moderate",
+    "confidence_basis": {
+     "independent_comments": 4,
+     "agreement": 0.875,
+     "sources": 3,
+     "has_reviewer": true,
+     "conflicting_evidence": true,
+     "clusters": 2
+    },
+    "evidence_ids": [
+     "T8",
+     "T9",
+     "C6",
+     "C17",
+     "C27",
+     "D5"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [
+      "C6",
+      "C17",
+      "C27"
+     ],
+     "neutral": [
+      "C1",
+      "C22"
+     ],
+     "mixed": [
+      "C4"
+     ],
+     "reviewer": [
+      "T8",
+      "T9",
+      "T14",
+      "T5"
+     ],
+     "reviewer_positive": [
+      "T8"
+     ],
+     "reviewer_negative": [
+      "T9",
+      "T14"
+     ],
+     "description": [
+      "D5",
+      "D7"
+     ]
+    },
+    "note": "कैमरा: कमेंट्स नकारात्मक, रिव्यूअर सकारात्मक।"
+   },
+   {
+    "aspect": "battery",
+    "display": "बैटरी",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "positive",
+    "community": {
+     "positive": 6,
+     "negative": 1,
+     "neutral": 1,
+     "mixed": 0,
+     "independent": 8,
+     "opinionated": 7,
+     "positive_share": 0.857,
+     "negative_share": 0.143,
+     "duplicates_excluded": 1
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 3,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 2,
+     "mixed": 0,
+     "net_score": 0.7
+    },
+    "agreement": "agree",
+    "confidence": "high",
+    "confidence_basis": {
+     "independent_comments": 7,
+     "agreement": 0.857,
+     "sources": 3,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 2
+    },
+    "evidence_ids": [
+     "T14",
+     "T6",
+     "C1",
+     "C2",
+     "C4",
+     "C22",
+     "D4"
+    ],
+    "evidence_keys": {
+     "positive": [
+      "C1",
+      "C2",
+      "C4",
+      "C10",
+      "C23",
+      "C24"
+     ],
+     "negative": [
+      "C22"
+     ],
+     "neutral": [
+      "C16"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T14",
+      "T6",
+      "T13"
+     ],
+     "reviewer_positive": [
+      "T14"
+     ],
+     "reviewer_negative": [],
+     "description": [
+      "D4",
+      "D7"
+     ]
+    },
+    "note": "बैटरी: कमेंट्स सकारात्मक, रिव्यूअर सकारात्मक।"
+   },
+   {
+    "aspect": "software",
+    "display": "सॉफ्टवेयर",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "negative",
+    "community_sentiment": "negative",
+    "community": {
+     "positive": 0,
+     "negative": 3,
+     "neutral": 3,
+     "mixed": 0,
+     "independent": 6,
+     "opinionated": 3,
+     "positive_share": 0.0,
+     "negative_share": 1.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "mixed",
+    "reviewer": {
+     "mentions": 2,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 1,
+     "net_score": 0.144
+    },
+    "agreement": "partial",
+    "confidence": "moderate",
+    "confidence_basis": {
+     "independent_comments": 3,
+     "agreement": 1.0,
+     "sources": 3,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 1
+    },
+    "evidence_ids": [
+     "T4",
+     "T11",
+     "C3",
+     "C13",
+     "C28",
+     "D7"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [
+      "C3",
+      "C13",
+      "C28"
+     ],
+     "neutral": [
+      "C2",
+      "C12",
+      "C18"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T4",
+      "T11"
+     ],
+     "reviewer_positive": [
+      "T4"
+     ],
+     "reviewer_negative": [
+      "T11"
+     ],
+     "description": [
+      "D7"
+     ]
+    },
+    "note": "सॉफ्टवेयर: कमेंट्स नकारात्मक, रिव्यूअर मिली-जुली।"
+   },
+   {
+    "aspect": "charging",
+    "display": "चार्जिंग",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "positive",
+    "community": {
+     "positive": 3,
+     "negative": 0,
+     "neutral": 3,
+     "mixed": 0,
+     "independent": 6,
+     "opinionated": 3,
+     "positive_share": 1.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 2,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "net_score": 0.5
+    },
+    "agreement": "agree",
+    "confidence": "moderate",
+    "confidence_basis": {
+     "independent_comments": 3,
+     "agreement": 1.0,
+     "sources": 3,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 1
+    },
+    "evidence_ids": [
+     "T2",
+     "T7",
+     "C9",
+     "C10",
+     "C25",
+     "D4"
+    ],
+    "evidence_keys": {
+     "positive": [
+      "C9",
+      "C10",
+      "C25"
+     ],
+     "negative": [],
+     "neutral": [
+      "C2",
+      "C7",
+      "C16"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T2",
+      "T7"
+     ],
+     "reviewer_positive": [
+      "T2"
+     ],
+     "reviewer_negative": [],
+     "description": [
+      "D4"
+     ]
+    },
+    "note": "चार्जिंग: कमेंट्स सकारात्मक, रिव्यूअर सकारात्मक।"
+   },
+   {
+    "aspect": "heating",
+    "display": "हीटिंग",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "negative",
+    "community_sentiment": "negative",
+    "community": {
+     "positive": 1,
+     "negative": 4,
+     "neutral": 0,
+     "mixed": 1,
+     "independent": 6,
+     "opinionated": 6,
+     "positive_share": 0.25,
+     "negative_share": 0.75,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "net_score": 0.702
+    },
+    "agreement": "conflict",
+    "confidence": "moderate",
+    "confidence_basis": {
+     "independent_comments": 6,
+     "agreement": 0.75,
+     "sources": 3,
+     "has_reviewer": true,
+     "conflicting_evidence": true,
+     "clusters": 3
+    },
+    "evidence_ids": [
+     "T5",
+     "C14",
+     "C1",
+     "C4",
+     "C7",
+     "D7"
+    ],
+    "evidence_keys": {
+     "positive": [
+      "C14"
+     ],
+     "negative": [
+      "C1",
+      "C4",
+      "C7",
+      "C11"
+     ],
+     "neutral": [],
+     "mixed": [
+      "C8"
+     ],
+     "reviewer": [
+      "T5"
+     ],
+     "reviewer_positive": [
+      "T5"
+     ],
+     "reviewer_negative": [],
+     "description": [
+      "D7"
+     ]
+    },
+    "note": "हीटिंग: कमेंट्स नकारात्मक, रिव्यूअर सकारात्मक।"
+   },
+   {
+    "aspect": "display",
+    "display": "डिस्प्ले",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "positive",
+    "community": {
+     "positive": 2,
+     "negative": 0,
+     "neutral": 3,
+     "mixed": 0,
+     "independent": 5,
+     "opinionated": 2,
+     "positive_share": 1.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "neutral",
+    "reviewer": {
+     "mentions": 2,
+     "positive": 0,
+     "negative": 0,
+     "neutral": 2,
+     "mixed": 0,
+     "net_score": 0.0
+    },
+    "agreement": "partial",
+    "confidence": "moderate",
+    "confidence_basis": {
+     "independent_comments": 2,
+     "agreement": 1.0,
+     "sources": 3,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 1
+    },
+    "evidence_ids": [
+     "T3",
+     "T13",
+     "C5",
+     "C26",
+     "D1"
+    ],
+    "evidence_keys": {
+     "positive": [
+      "C5",
+      "C26"
+     ],
+     "negative": [],
+     "neutral": [
+      "C16",
+      "C19",
+      "C29"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T3",
+      "T13"
+     ],
+     "reviewer_positive": [],
+     "reviewer_negative": [],
+     "description": [
+      "D1"
+     ]
+    },
+    "note": "डिस्प्ले: कमेंट्स सकारात्मक, रिव्यूअर तटस्थ।"
+   },
+   {
+    "aspect": "price",
+    "display": "कीमत",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "insufficient",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 1,
+     "neutral": 4,
+     "mixed": 0,
+     "independent": 5,
+     "opinionated": 1,
+     "positive_share": 0.0,
+     "negative_share": 1.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "neutral",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "net_score": 0.0
+    },
+    "agreement": "reviewer_only",
+    "confidence": "moderate",
+    "confidence_basis": {
+     "independent_comments": 1,
+     "agreement": 1.0,
+     "sources": 3,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 1
+    },
+    "evidence_ids": [
+     "T11",
+     "C16",
+     "D6"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [
+      "C16"
+     ],
+     "neutral": [
+      "C3",
+      "C18",
+      "C22"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T11"
+     ],
+     "reviewer_positive": [],
+     "reviewer_negative": [],
+     "description": [
+      "D6",
+      "D8"
+     ]
+    },
+    "note": "कीमत: कमेंट्स बहुत कम कमेंट्स, रिव्यूअर तटस्थ।"
+   },
+   {
+    "aspect": "performance",
+    "display": "परफॉर्मेंस",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "insufficient",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 1,
+     "negative": 0,
+     "neutral": 4,
+     "mixed": 0,
+     "independent": 5,
+     "opinionated": 1,
+     "positive_share": 1.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "neutral",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "net_score": 0.0
+    },
+    "agreement": "reviewer_only",
+    "confidence": "moderate",
+    "confidence_basis": {
+     "independent_comments": 1,
+     "agreement": 1.0,
+     "sources": 3,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 1
+    },
+    "evidence_ids": [
+     "T4",
+     "C4",
+     "D2"
+    ],
+    "evidence_keys": {
+     "positive": [
+      "C4"
+     ],
+     "negative": [],
+     "neutral": [
+      "C8",
+      "C11",
+      "C15"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T4"
+     ],
+     "reviewer_positive": [],
+     "reviewer_negative": [],
+     "description": [
+      "D2",
+      "D7"
+     ]
+    },
+    "note": "परफॉर्मेंस: कमेंट्स बहुत कम कमेंट्स, रिव्यूअर तटस्थ।"
+   },
+   {
+    "aspect": "design",
+    "display": "डिज़ाइन",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 0,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 2,
+     "positive": 2,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "net_score": 1.43
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T8",
+     "T3"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T8",
+      "T3"
+     ],
+     "reviewer_positive": [
+      "T8",
+      "T3"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "डिज़ाइन: कमेंट्स बहुत कम कमेंट्स, रिव्यूअर सकारात्मक।"
+   },
+   {
+    "aspect": "build",
+    "display": "बिल्ड क्वालिटी",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "independent": 1,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 2,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "net_score": 0.9
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T2",
+     "T5"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [
+      "C1"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T2",
+      "T5"
+     ],
+     "reviewer_positive": [
+      "T2"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "बिल्ड क्वालिटी: कमेंट्स बहुत कम कमेंट्स, रिव्यूअर सकारात्मक।"
+   },
+   {
+    "aspect": "biometrics",
+    "display": "फिंगरप्रिंट",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 1,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 1,
+     "opinionated": 1,
+     "positive_share": 0.0,
+     "negative_share": 1.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "net_score": 0.4
+    },
+    "agreement": "reviewer_only",
+    "confidence": "moderate",
+    "confidence_basis": {
+     "independent_comments": 1,
+     "agreement": 1.0,
+     "sources": 2,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 1
+    },
+    "evidence_ids": [
+     "T12",
+     "C12"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [
+      "C12"
+     ],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T12"
+     ],
+     "reviewer_positive": [
+      "T12"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "फिंगरप्रिंट: कमेंट्स बहुत कम कमेंट्स, रिव्यूअर सकारात्मक।"
+   },
+   {
+    "aspect": "storage",
+    "display": "स्टोरेज",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "insufficient",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 0,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "neutral",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "net_score": 0.0
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 2,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T4",
+     "D3"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [
+      "T4"
+     ],
+     "reviewer_positive": [],
+     "reviewer_negative": [],
+     "description": [
+      "D3"
+     ]
+    },
+    "note": "स्टोरेज: कमेंट्स बहुत कम कमेंट्स, रिव्यूअर तटस्थ।"
+   },
+   {
+    "aspect": "audio",
+    "display": "स्पीकर",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 1,
+     "mixed": 0,
+     "independent": 1,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 1,
+     "net_score": 0.27
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T10"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [
+      "C5"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T10"
+     ],
+     "reviewer_positive": [
+      "T10"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "स्पीकर: कमेंट्स बहुत कम कमेंट्स, रिव्यूअर सकारात्मक।"
+   },
+   {
+    "aspect": "connectivity",
+    "display": "नेटवर्क",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "positive",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 0,
+     "neutral": 4,
+     "mixed": 0,
+     "independent": 4,
+     "opinionated": 0,
+     "positive_share": 0.0,
+     "negative_share": 0.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": "positive",
+    "reviewer": {
+     "mentions": 1,
+     "positive": 1,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "net_score": 0.5
+    },
+    "agreement": "reviewer_only",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 0,
+     "agreement": 0.0,
+     "sources": 1,
+     "has_reviewer": true,
+     "conflicting_evidence": false,
+     "clusters": 0
+    },
+    "evidence_ids": [
+     "T12"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [],
+     "neutral": [
+      "C1",
+      "C20",
+      "C21"
+     ],
+     "mixed": [],
+     "reviewer": [
+      "T12"
+     ],
+     "reviewer_positive": [
+      "T12"
+     ],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "नेटवर्क: कमेंट्स बहुत कम कमेंट्स, रिव्यूअर सकारात्मक।"
+   },
+   {
+    "aspect": "reliability",
+    "display": "भरोसेमंद",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "insufficient",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 1,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 1,
+     "opinionated": 1,
+     "positive_share": 0.0,
+     "negative_share": 1.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": null,
+    "reviewer": {
+     "mentions": 0,
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "net_score": 0
+    },
+    "agreement": "none",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 1,
+     "agreement": 1.0,
+     "sources": 1,
+     "has_reviewer": false,
+     "conflicting_evidence": false,
+     "clusters": 1
+    },
+    "evidence_ids": [
+     "C12"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [
+      "C12"
+     ],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [],
+     "reviewer_positive": [],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": "भरोसेमंद: कमेंट्स बहुत कम कमेंट्स, रिव्यूअर चर्चा नहीं।"
+   },
+   {
+    "aspect": "after_sales",
+    "display": "सर्विस",
+    "product_key": "A",
+    "origin": "ontology",
+    "sentiment": "insufficient",
+    "community_sentiment": "insufficient",
+    "community": {
+     "positive": 0,
+     "negative": 1,
+     "neutral": 0,
+     "mixed": 0,
+     "independent": 1,
+     "opinionated": 1,
+     "positive_share": 0.0,
+     "negative_share": 1.0,
+     "duplicates_excluded": 0
+    },
+    "reviewer_stance": null,
+    "reviewer": {
+     "mentions": 0,
+     "positive": 0,
+     "negative": 0,
+     "neutral": 0,
+     "mixed": 0,
+     "net_score": 0
+    },
+    "agreement": "none",
+    "confidence": "limited",
+    "confidence_basis": {
+     "independent_comments": 1,
+     "agreement": 1.0,
+     "sources": 1,
+     "has_reviewer": false,
+     "conflicting_evidence": false,
+     "clusters": 1
+    },
+    "evidence_ids": [
+     "C12"
+    ],
+    "evidence_keys": {
+     "positive": [],
+     "negative": [
+      "C12"
+     ],
+     "neutral": [],
+     "mixed": [],
+     "reviewer": [],
+     "reviewer_positive": [],
+     "reviewer_negative": [],
+     "description": []
+    },
+    "note": null
+   }
+  ],
+  "comparison": null,
+  "reviewer_perspective": [
+   {
+    "text": "रिव्यूअर इन पहलुओं से संतुष्ट है: कैमरा, बैटरी, चार्जिंग, हीटिंग और डिज़ाइन।",
+    "evidence_ids": [
+     "T8",
+     "T14",
+     "T2",
+     "T5"
+    ],
+    "aspect": null
+   },
+   {
+    "text": "इन पर रिव्यूअर की राय मिली-जुली है: सॉफ्टवेयर।",
+    "evidence_ids": [
+     "T4"
+    ],
+    "aspect": null
+   }
+  ],
+  "community_perspective": [
+   {
+    "text": "कमेंट्स ज़्यादातर इन पर सकारात्मक हैं: बैटरी, चार्जिंग और डिस्प्ले।",
+    "evidence_ids": [
+     "C1",
+     "C9",
+     "C5"
+    ],
+    "aspect": null
+   },
+   {
+    "text": "कमेंट्स में ज़्यादातर इन पर समस्याएँ बताई गई हैं: कैमरा, सॉफ्टवेयर और हीटिंग।",
+    "evidence_ids": [
+     "C6",
+     "C3",
+     "C1"
+    ],
+    "aspect": null
+   },
+   {
+    "text": "19 प्रासंगिक कमेंट्स में यूज़र्स ने खुद इस्तेमाल करने का दावा किया है (सत्यापित नहीं)।",
+    "evidence_ids": [
+     "C1",
+     "C2",
+     "C3"
+    ],
+    "aspect": null
+   }
+  ],
+  "common_experiences": [
+   {
+    "text": "6 स्वतंत्र कमेंट्स (बैटरी, सकारात्मक): “Battery is honestly the best I've had, easily 7+ hrs SOT with 5G on”",
+    "evidence_ids": [
+     "C1",
+     "C2",
+     "C4",
+     "C10"
+    ],
+    "aspect": "battery",
+    "product_key": "A",
+    "cluster_key": "A:battery:positive:0",
+    "independent_count": 6,
+    "sentiment": "positive"
+   },
+   {
+    "text": "4 स्वतंत्र कमेंट्स (हीटिंग, नकारात्मक): “the \"no heating at all\" part is not my experience at all — 30 min of Battle Arena and the frame near the camera gets properly hot, and it starts dropping frames…”",
+    "evidence_ids": [
+     "C1",
+     "C4",
+     "C7",
+     "C11"
+    ],
+    "aspect": "heating",
+    "product_key": "A",
+    "cluster_key": "A:heating:negative:0",
+    "independent_count": 4,
+    "sentiment": "negative"
+   },
+   {
+    "text": "3 स्वतंत्र कमेंट्स (सॉफ्टवेयर, नकारात्मक): “The amount of bloatware on this is ridiculous”",
+    "evidence_ids": [
+     "C3",
+     "C13",
+     "C28"
+    ],
+    "aspect": "software",
+    "product_key": "A",
+    "cluster_key": "A:software:negative:0",
+    "independent_count": 3,
+    "sentiment": "negative"
+   },
+   {
+    "text": "3 स्वतंत्र कमेंट्स (कैमरा, नकारात्मक): “Camera is great in daylight”",
+    "evidence_ids": [
+     "C6",
+     "C17",
+     "C27"
+    ],
+    "aspect": "camera",
+    "product_key": "A",
+    "cluster_key": "A:camera:negative:0",
+    "independent_count": 3,
+    "sentiment": "negative"
+   },
+   {
+    "text": "3 स्वतंत्र कमेंट्स (चार्जिंग, सकारात्मक): “mera phone aadhe ghante me full ho jata hai, charging toh rocket hai bhai 🚀”",
+    "evidence_ids": [
+     "C9",
+     "C10",
+     "C25"
+    ],
+    "aspect": "charging",
+    "product_key": "A",
+    "cluster_key": "A:charging:positive:0",
+    "independent_count": 3,
+    "sentiment": "positive"
+   }
+  ],
+  "conflicts": [
+   {
+    "aspect": "camera",
+    "display": "कैमरा",
+    "product_key": "A",
+    "type": "reviewer_vs_community",
+    "severity": 0.677,
+    "text": "कैमरा: रिव्यूअर की राय सकारात्मक है, जबकि 4 स्वतंत्र कमेंट्स नकारात्मक अनुभव बताते हैं। उपलब्ध सबूत किसी एक जैसे अनुभव को साबित नहीं करते।",
+    "evidence_ids": [
+     "T8",
+     "C6",
+     "C17",
+     "C27",
+     "C4"
+    ],
+    "side_a": {
+     "label": "reviewer",
+     "sentiment": "positive",
+     "count": 1,
+     "evidence_keys": [
+      "T8"
+     ]
+    },
+    "side_b": {
+     "label": "community",
+     "sentiment": "negative",
+     "count": 4,
+     "share": 0.875,
+     "evidence_keys": [
+      "C6",
+      "C17",
+      "C27",
+      "C4"
+     ]
+    }
+   },
+   {
+    "aspect": "heating",
+    "display": "हीटिंग",
+    "product_key": "A",
+    "type": "reviewer_vs_community",
+    "severity": 0.646,
+    "text": "हीटिंग: रिव्यूअर की राय सकारात्मक है, जबकि 5 स्वतंत्र कमेंट्स नकारात्मक अनुभव बताते हैं। उपलब्ध सबूत किसी एक जैसे अनुभव को साबित नहीं करते।",
+    "evidence_ids": [
+     "T5",
+     "C1",
+     "C4",
+     "C7",
+     "C11"
+    ],
+    "side_a": {
+     "label": "reviewer",
+     "sentiment": "positive",
+     "count": 1,
+     "evidence_keys": [
+      "T5"
+     ]
+    },
+    "side_b": {
+     "label": "community",
+     "sentiment": "negative",
+     "count": 5,
+     "share": 0.75,
+     "evidence_keys": [
+      "C1",
+      "C4",
+      "C7",
+      "C11",
+      "C8"
+     ]
+    }
+   },
+   {
+    "aspect": "software",
+    "display": "सॉफ्टवेयर",
+    "product_key": "A",
+    "type": "claim_vs_experience",
+    "severity": 0.6,
+    "text": "सॉफ्टवेयर: डिस्क्रिप्शन में इसके बारे में दावे हैं, जबकि 3 कमेंट्स समस्याएँ बताते हैं।",
+    "evidence_ids": [
+     "D7",
+     "C3",
+     "C13",
+     "C28"
+    ],
+    "side_a": {
+     "label": "description",
+     "sentiment": "claim",
+     "description_mentions": 1,
+     "evidence_keys": [
+      "D7"
+     ]
+    },
+    "side_b": {
+     "label": "community",
+     "sentiment": "negative",
+     "count": 3,
+     "evidence_keys": [
+      "C3",
+      "C13",
+      "C28"
+     ]
+    }
+   }
+  ],
+  "product_information": {
+   "facts": [
+    {
+     "evidence_id": "D1",
+     "text": "Display: 6.7\" AMOLED, 120Hz",
+     "aspects": [
+      "display"
+     ]
+    },
+    {
+     "evidence_id": "D2",
+     "text": "Chipset: Kestrel K9",
+     "aspects": [
+      "performance"
+     ]
+    },
+    {
+     "evidence_id": "D3",
+     "text": "RAM/Storage: 12GB / 256GB",
+     "aspects": [
+      "storage"
+     ]
+    },
+    {
+     "evidence_id": "D4",
+     "text": "Battery: 5500 mAh, 80W wired charging (charger in box)",
+     "aspects": [
+      "battery",
+      "charging"
+     ]
+    },
+    {
+     "evidence_id": "D5",
+     "text": "Cameras: 50MP main + 8MP ultrawide, 32MP selfie",
+     "aspects": [
+      "camera"
+     ]
+    },
+    {
+     "evidence_id": "D6",
+     "text": "Price: $449",
+     "aspects": [
+      "price"
+     ]
+    },
+    {
+     "evidence_id": "D7",
+     "text": "Zenvo X5 Pro full review after two weeks of daily use — battery, cameras, gaming, heating and software.",
+     "aspects": [
+      "battery",
+      "camera",
+      "heating",
+      "performance",
+      "software"
+     ]
+    },
+    {
+     "evidence_id": "D8",
+     "text": "As an affiliate I may earn a small commission at no extra cost to you.",
+     "aspects": [
+      "price"
+     ]
+    }
+   ],
+   "flags": {
+    "links": 1,
+    "affiliate_links": 1,
+    "store_links": 0,
+    "chapters": [
+     {
+      "start_seconds": 0,
+      "title": "Intro"
+     },
+     {
+      "start_seconds": 18,
+      "title": "Unboxing & Design"
+     },
+     {
+      "start_seconds": 62,
+      "title": "Display"
+     },
+     {
+      "start_seconds": 115,
+      "title": "Performance"
+     },
+     {
+      "start_seconds": 170,
+      "title": "Gaming & Heating"
+     },
+     {
+      "start_seconds": 238,
+      "title": "Battery"
+     },
+     {
+      "start_seconds": 300,
+      "title": "Charging"
+     },
+     {
+      "start_seconds": 345,
+      "title": "Cameras"
+     },
+     {
+      "start_seconds": 480,
+      "title": "Speakers"
+     },
+     {
+      "start_seconds": 528,
+      "title": "Software"
+     },
+     {
+      "start_seconds": 600,
+      "title": "Connectivity"
+     },
+     {
+      "start_seconds": 640,
+      "title": "Price & Verdict"
+     }
+    ],
+    "specs": [
+     "Display: 6.7\" AMOLED, 120Hz",
+     "Chipset: Kestrel K9",
+     "RAM/Storage: 12GB / 256GB",
+     "Battery: 5500 mAh, 80W wired charging (charger in box)",
+     "Cameras: 50MP main + 8MP ultrawide, 32MP selfie",
+     "Price: $449"
+    ],
+    "prices": [
+     "$449"
+    ],
+    "hashtags": [
+     "ZenvoX5Pro",
+     "SmartphoneReview"
+    ],
+    "is_sponsored": false,
+    "sponsor_indicators": [],
+    "has_affiliate_links": true,
+    "review_unit_provided": false
+   },
+   "has_paid_product_placement": null
+  },
+  "useful_comments": [
+   "C1",
+   "C2",
+   "C3",
+   "C4",
+   "C5",
+   "C6",
+   "C8",
+   "C7",
+   "C9",
+   "C10"
+  ],
+  "transcript_moments": [
+   {
+    "evidence_id": "T2",
+    "timestamp": "0:18",
+    "start_time": 18.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=18s",
+    "text": "In the box you get the phone, an 80 watt charger, a cable and a clear case. The phone has an aluminium frame and a matte glass back that doesn't pick up fingerprints. It weighs 198 grams, which feels balanced, and the buttons are nice and clicky.",
+    "aspects": [
+     {
+      "aspect": "charging",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "build",
+      "sentiment": "positive"
+     }
+    ]
+   },
+   {
+    "evidence_id": "T3",
+    "timestamp": "1:02",
+    "start_time": 62.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=62s",
+    "text": "The display is a 6.7 inch 120 hertz AMOLED panel. Outdoors in direct sunlight I never struggled to read anything, and HDR content looks really punchy. My only nitpick is that the curved edges cause the occasional accidental touch.",
+    "aspects": [
+     {
+      "aspect": "display",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "design",
+      "sentiment": "positive"
+     }
+    ]
+   },
+   {
+    "evidence_id": "T4",
+    "timestamp": "1:55",
+    "start_time": 115.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=115s",
+    "text": "It runs the Kestrel K9 chip with 12 gigs of RAM. Day to day it's buttery smooth, apps open instantly, and I kept twenty plus apps in memory without any reloads.",
+    "aspects": [
+     {
+      "aspect": "performance",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "storage",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "software",
+      "sentiment": "positive"
+     }
+    ]
+   },
+   {
+    "evidence_id": "T5",
+    "timestamp": "2:50",
+    "start_time": 170.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=170s",
+    "text": "I played Battle Arena Mobile at max settings for about forty minutes. The frame rate stayed around sixty, and honestly, there was no heating at all. It got slightly warm near the camera, but nothing I'd call uncomfortable.",
+    "aspects": [
+     {
+      "aspect": "heating",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "build",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "camera",
+      "sentiment": "neutral"
+     }
+    ]
+   },
+   {
+    "evidence_id": "T8",
+    "timestamp": "5:45",
+    "start_time": 345.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=345s",
+    "text": "On to the cameras. The 50 megapixel main camera in daylight gives sharp photos with natural colours, and portrait edge detection is really good.",
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "design",
+      "sentiment": "positive"
+     }
+    ]
+   },
+   {
+    "evidence_id": "T11",
+    "timestamp": "8:48",
+    "start_time": 528.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=528s",
+    "text": "Software is ZenOS 4 on Android 15. It's smooth, but there's a lot of preinstalled bloatware and some of those apps keep pushing notifications. You can uninstall most of them, but they shouldn't be there on a phone at this price. Zenvo promises three years of OS updates.",
+    "aspects": [
+     {
+      "aspect": "software",
+      "sentiment": "mixed"
+     },
+     {
+      "aspect": "price",
+      "sentiment": "neutral"
+     }
+    ]
+   },
+   {
+    "evidence_id": "T12",
+    "timestamp": "10:00",
+    "start_time": 600.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=600s",
+    "text": "You get 5G, Wi-Fi 7, and the in-display fingerprint scanner is fast. Call quality was clear on both SIMs.",
+    "aspects": [
+     {
+      "aspect": "biometrics",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "connectivity",
+      "sentiment": "positive"
+     }
+    ]
+   },
+   {
+    "evidence_id": "T14",
+    "timestamp": "11:40",
+    "start_time": 700.0,
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=700s",
+    "text": "So should you buy it? If you want a phone that lasts all day and you mostly take daytime photos, yes. If low-light photography is your priority, look elsewhere.",
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "camera",
+      "sentiment": "neutral"
+     }
+    ]
+   }
+  ],
+  "statistics": {
+   "comments_fetched": 38,
+   "top_level_comments": 32,
+   "replies": 6,
+   "comments_reported_by_youtube": 38,
+   "relevant_comments": 31,
+   "spam_filtered": 4,
+   "duplicates": 2,
+   "injection_flagged": 1,
+   "claimed_experience_comments": 19,
+   "languages": {
+    "en": 30,
+    "hinglish": 4,
+    "mixed": 2,
+    "hi": 2
+   },
+   "relevant_languages": {
+    "en": 23,
+    "hinglish": 4,
+    "mixed": 2,
+    "hi": 2
+   },
+   "comment_types": {
+    "product_experience": 19,
+    "spam": 4,
+    "product_praise": 3,
+    "price_discussion": 3,
+    "off_topic": 2,
+    "product_criticism": 2,
+    "technical_question": 1,
+    "product_question": 1,
+    "video_appreciation": 1,
+    "comparison": 1,
+    "complaint": 1
+   },
+   "transcript_available": true,
+   "transcript_provider": "sample_fixture",
+   "transcript_language": "en",
+   "transcript_auto_generated": false,
+   "clusters": 15,
+   "aspects": 16,
+   "content_language": "en"
+  },
+  "clusters": [
+   {
+    "key": "A:battery:positive:0",
+    "aspect": "battery",
+    "display": "बैटरी",
+    "product_key": "A",
+    "sentiment": "positive",
+    "size": 7,
+    "independent_count": 6,
+    "representative_id": "C1",
+    "member_ids": [
+     "C1",
+     "C2",
+     "C4",
+     "C10",
+     "C23",
+     "C24",
+     "C31"
+    ],
+    "languages": {
+     "en": 5,
+     "hinglish": 1
+    }
+   },
+   {
+    "key": "A:heating:negative:0",
+    "aspect": "heating",
+    "display": "हीटिंग",
+    "product_key": "A",
+    "sentiment": "negative",
+    "size": 4,
+    "independent_count": 4,
+    "representative_id": "C1",
+    "member_ids": [
+     "C1",
+     "C4",
+     "C7",
+     "C11"
+    ],
+    "languages": {
+     "en": 3,
+     "hinglish": 1
+    }
+   },
+   {
+    "key": "A:software:negative:0",
+    "aspect": "software",
+    "display": "सॉफ्टवेयर",
+    "product_key": "A",
+    "sentiment": "negative",
+    "size": 3,
+    "independent_count": 3,
+    "representative_id": "C3",
+    "member_ids": [
+     "C3",
+     "C13",
+     "C28"
+    ],
+    "languages": {
+     "en": 1,
+     "hinglish": 1,
+     "hi": 1
+    }
+   },
+   {
+    "key": "A:camera:negative:0",
+    "aspect": "camera",
+    "display": "कैमरा",
+    "product_key": "A",
+    "sentiment": "negative",
+    "size": 3,
+    "independent_count": 3,
+    "representative_id": "C6",
+    "member_ids": [
+     "C6",
+     "C17",
+     "C27"
+    ],
+    "languages": {
+     "en": 2,
+     "mixed": 1
+    }
+   },
+   {
+    "key": "A:charging:positive:0",
+    "aspect": "charging",
+    "display": "चार्जिंग",
+    "product_key": "A",
+    "sentiment": "positive",
+    "size": 3,
+    "independent_count": 3,
+    "representative_id": "C9",
+    "member_ids": [
+     "C9",
+     "C10",
+     "C25"
+    ],
+    "languages": {
+     "hinglish": 1,
+     "en": 2
+    }
+   },
+   {
+    "key": "A:display:positive:0",
+    "aspect": "display",
+    "display": "डिस्प्ले",
+    "product_key": "A",
+    "sentiment": "positive",
+    "size": 2,
+    "independent_count": 2,
+    "representative_id": "C5",
+    "member_ids": [
+     "C5",
+     "C26"
+    ],
+    "languages": {
+     "en": 2
+    }
+   },
+   {
+    "key": "A:heating:positive:0",
+    "aspect": "heating",
+    "display": "हीटिंग",
+    "product_key": "A",
+    "sentiment": "positive",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C14",
+    "member_ids": [
+     "C14"
+    ],
+    "languages": {
+     "en": 1
+    }
+   },
+   {
+    "key": "A:camera:mixed:0",
+    "aspect": "camera",
+    "display": "कैमरा",
+    "product_key": "A",
+    "sentiment": "mixed",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C4",
+    "member_ids": [
+     "C4"
+    ],
+    "languages": {
+     "hinglish": 1
+    }
+   },
+   {
+    "key": "A:performance:positive:0",
+    "aspect": "performance",
+    "display": "परफॉर्मेंस",
+    "product_key": "A",
+    "sentiment": "positive",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C4",
+    "member_ids": [
+     "C4"
+    ],
+    "languages": {
+     "hinglish": 1
+    }
+   },
+   {
+    "key": "A:battery:negative:0",
+    "aspect": "battery",
+    "display": "बैटरी",
+    "product_key": "A",
+    "sentiment": "negative",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C22",
+    "member_ids": [
+     "C22"
+    ],
+    "languages": {
+     "en": 1
+    }
+   },
+   {
+    "key": "A:price:negative:0",
+    "aspect": "price",
+    "display": "कीमत",
+    "product_key": "A",
+    "sentiment": "negative",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C16",
+    "member_ids": [
+     "C16"
+    ],
+    "languages": {
+     "en": 1
+    }
+   },
+   {
+    "key": "A:reliability:negative:0",
+    "aspect": "reliability",
+    "display": "भरोसेमंद",
+    "product_key": "A",
+    "sentiment": "negative",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C12",
+    "member_ids": [
+     "C12"
+    ],
+    "languages": {
+     "en": 1
+    }
+   },
+   {
+    "key": "A:biometrics:negative:0",
+    "aspect": "biometrics",
+    "display": "फिंगरप्रिंट",
+    "product_key": "A",
+    "sentiment": "negative",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C12",
+    "member_ids": [
+     "C12"
+    ],
+    "languages": {
+     "en": 1
+    }
+   },
+   {
+    "key": "A:after_sales:negative:0",
+    "aspect": "after_sales",
+    "display": "सर्विस",
+    "product_key": "A",
+    "sentiment": "negative",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C12",
+    "member_ids": [
+     "C12"
+    ],
+    "languages": {
+     "en": 1
+    }
+   },
+   {
+    "key": "A:heating:mixed:0",
+    "aspect": "heating",
+    "display": "हीटिंग",
+    "product_key": "A",
+    "sentiment": "mixed",
+    "size": 1,
+    "independent_count": 1,
+    "representative_id": "C8",
+    "member_ids": [
+     "C8"
+    ],
+    "languages": {
+     "mixed": 1
+    }
+   }
+  ],
+  "limitations": [
+   {
+    "code": "sample_size",
+    "message": "38 कमेंट्स और रिप्लाई का विश्लेषण किया गया (YouTube के अनुसार लगभग 38 में से)।",
+    "message_en": "38 comments and replies were analysed out of about 38 reported by YouTube."
+   },
+   {
+    "code": "code_mixing",
+    "message": "हिंग्लिश और मिली-जुली भाषा को लेक्सिकॉन और बहुभाषी एम्बेडिंग से समझा जाता है; व्यंग्य और स्लैंग गलत पढ़े जा सकते हैं।",
+    "message_en": "Hinglish and code-mixed text is handled with lexicons and multilingual embeddings; sarcasm and slang can be misread."
+   },
+   {
+    "code": "manipulation",
+    "message": "डुप्लिकेट कमेंट्स एक बार गिने गए और निर्देश-जैसे कमेंट्स हटाए गए। संगठित या बॉट गतिविधि से इनकार नहीं किया जा सकता।",
+    "message_en": "2 duplicate/near-duplicate comment(s) were counted once and 1 instruction-like comment(s) were excluded. Coordinated or bot activity cannot be ruled out."
+   },
+   {
+    "code": "selection_bias",
+    "message": "YouTube पर कमेंट करने वाले सभी खरीदारों का प्रतिनिधित्व नहीं करते। संख्याएँ केवल उपलब्ध कमेंट्स के बारे में हैं।",
+    "message_en": "YouTube commenters are a self-selected audience (fans, critics, people with problems) and do not represent all buyers. Counts describe the available comments only."
+   },
+   {
+    "code": "affiliate",
+    "message": "डिस्क्रिप्शन में एफिलिएट लिंक हैं; इन्हें किसी दावे का सबूत नहीं माना गया।",
+    "message_en": "The description contains affiliate links; they are not treated as evidence for any product claim."
+   },
+   {
+    "code": "api",
+    "message": "डेटा YouTube Data API से है (केवल सार्वजनिक कमेंट्स); हटाए गए या समीक्षा में रुके कमेंट्स शामिल नहीं हैं।",
+    "message_en": "Data comes from the YouTube Data API (public comments only); deleted, held-for-review and very new comments are not included."
+   }
+  ],
+  "evidence": {
+   "C1": {
+    "key": "C1",
+    "source": "comment",
+    "text": "Been using the X5 Pro for about 5 weeks now. Battery is honestly the best I've had, easily 7+ hrs SOT with 5G on. BUT the \"no heating at all\" part is not my experience at all — 30 min of Battle Arena and the frame near the camera gets properly hot, and it starts dropping frames after that. Fine for normal use though.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c001",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 214,
+    "reply_count": 3,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "connectivity",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "heating",
+      "sentiment": "negative"
+     },
+     {
+      "aspect": "build",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "camera",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": "A:battery:positive:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": 35.0,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C10": {
+    "key": "C10",
+    "source": "comment",
+    "text": "The 80W charger is a lifesaver. 15 mins on the charger while I shower and I'm good for the whole day",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c029",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 73,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "charging",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "battery",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": "A:charging:positive:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C11": {
+    "key": "C11",
+    "source": "comment",
+    "text": "Same here. Mine gets hot while gaming even with the case off. Didn't expect that after watching this review.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c002",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 41,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "heating",
+      "sentiment": "negative"
+     },
+     {
+      "aspect": "performance",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": "A:heating:negative:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": true,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C12": {
+    "key": "C12",
+    "source": "comment",
+    "text": "Fingerprint sensor stopped working after the ZenOS 4.0.2 update. Service center in my city quoted 10 days for a repair. It fixed itself after the next patch, but the after-sales experience was awful.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c034",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 15,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "reliability",
+      "sentiment": "negative"
+     },
+     {
+      "aspect": "biometrics",
+      "sentiment": "negative"
+     },
+     {
+      "aspect": "software",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "after_sales",
+      "sentiment": "negative"
+     }
+    ],
+    "cluster_key": "A:reliability:negative:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "complaint"
+    }
+   },
+   "C13": {
+    "key": "C13",
+    "source": "comment",
+    "text": "Mere phone me itne saare faltu apps pehle se kyu the yaar 😤 notification me roz ads aate hai",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c011",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 64,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "software",
+      "sentiment": "negative"
+     }
+    ],
+    "cluster_key": "A:software:negative:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C14": {
+    "key": "C14",
+    "source": "comment",
+    "text": "\"No heating at all\" 😂 mine doubles as a hand warmer in December. Thanks Zenvo, very thoughtful",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c018",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 312,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "heating",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": "A:heating:positive:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C15": {
+    "key": "C15",
+    "source": "comment",
+    "text": "bhai mera bhi same scene hai, 25-30 min game khelo toh phone tawa ban jata hai 🥵 baaki sab badhiya hai",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c004",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 33,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "performance",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": true,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C16": {
+    "key": "C16",
+    "source": "comment",
+    "text": "$449 is a lot when the regular X5 is $329 with the same battery. The Pro only makes sense if you care about the 120Hz panel and the faster charging.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c033",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 44,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "price",
+      "sentiment": "negative"
+     },
+     {
+      "aspect": "battery",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "display",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "charging",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": "A:price:negative:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "price_discussion"
+    }
+   },
+   "C17": {
+    "key": "C17",
+    "source": "comment",
+    "text": "मेरे फ़ोन में Night mode वाली photos बहुत blur आती हैं, दिन में ठीक है",
+    "translated_text": null,
+    "language": "mixed",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c016",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 29,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "negative"
+     }
+    ],
+    "cluster_key": "A:camera:negative:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C18": {
+    "key": "C18",
+    "source": "comment",
+    "text": "You can disable most of it under Settings > Apps > Special access, took me 5 mins. Annoying but not a deal breaker.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c010",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 37,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "software",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "price",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": true,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C19": {
+    "key": "C19",
+    "source": "comment",
+    "text": "धूप में भी स्क्रीन एकदम साफ़ दिखती है, मैं दो हफ़्ते से इस्तेमाल कर रहा हूँ",
+    "translated_text": null,
+    "language": "hi",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c025",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 17,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "display",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C2": {
+    "key": "C2",
+    "source": "comment",
+    "text": "3 month update: battery still easily lasts a full day. I unplug at 7am and I'm usually around 30% by 11pm with WhatsApp, Maps, Spotify and ~2 hrs of YouTube. No noticeable degradation yet. 20 to 100% charging takes about 30 min.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c006",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 9,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "software",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "charging",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": "A:battery:positive:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": 90.0,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C20": {
+    "key": "C20",
+    "source": "comment",
+    "text": "No eSIM on my unit (global version), only dual physical SIM.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c013",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 15,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "connectivity",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": true,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C21": {
+    "key": "C21",
+    "source": "comment",
+    "text": "Should I buy this or wait for the X6? I mostly use my phone for Instagram and calls",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c026",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 12,
+    "reply_count": 1,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "connectivity",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C22": {
+    "key": "C22",
+    "source": "comment",
+    "text": "Honestly the Corvana Neo 3 gives you a better low-light camera for $50 less. Battery is worse on it though.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c032",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 58,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "price",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "battery",
+      "sentiment": "negative"
+     }
+    ],
+    "cluster_key": "A:battery:negative:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "price_discussion"
+    }
+   },
+   "C23": {
+    "key": "C23",
+    "source": "comment",
+    "text": "For Insta and calls this is overkill tbh, but the battery alone makes it worth it. I'd buy now, the X6 is months away.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c027",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 9,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "connectivity",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "battery",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": "A:battery:positive:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": true,
+     "duplicate": false,
+     "comment_type": "product_praise"
+    }
+   },
+   "C24": {
+    "key": "C24",
+    "source": "comment",
+    "text": "Battery backup is insane on this thing 🔥🔥",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c007",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 88,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": "A:battery:positive:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_praise"
+    }
+   },
+   "C25": {
+    "key": "C25",
+    "source": "comment",
+    "text": "charging speed is crazy fast for this price",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c030",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 19,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "charging",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "price",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": "A:charging:positive:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "price_discussion"
+    }
+   },
+   "C26": {
+    "key": "C26",
+    "source": "comment",
+    "text": "Outdoor brightness is not bad at all, honestly better than what my old phone could do in direct sun",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c024",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 21,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "display",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": "A:display:positive:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "comparison"
+    }
+   },
+   "C27": {
+    "key": "C27",
+    "source": "comment",
+    "text": "low light pics look so soft in your samples ngl",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c015",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 35,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "negative"
+     }
+    ],
+    "cluster_key": "A:camera:negative:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_criticism"
+    }
+   },
+   "C28": {
+    "key": "C28",
+    "source": "comment",
+    "text": "इतने सारे बेकार ऐप पहले से भरे हुए थे, सब हटाने में आधा घंटा लग गया 😒",
+    "translated_text": null,
+    "language": "hi",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c037",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 27,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "software",
+      "sentiment": "negative"
+     }
+    ],
+    "cluster_key": "A:software:negative:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_criticism"
+    }
+   },
+   "C29": {
+    "key": "C29",
+    "source": "comment",
+    "text": "did you try turning off 120hz in game mode? asking cuz I'm planning to buy one",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c003",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 6,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "display",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "performance",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": true,
+     "duplicate": false,
+     "comment_type": "technical_question"
+    }
+   },
+   "C3": {
+    "key": "C3",
+    "source": "comment",
+    "text": "The amount of bloatware on this is ridiculous. Counted 14 preinstalled apps on mine and the \"Theme Store\" pushes an ad notification every single day. At $449 that's just not acceptable.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c009",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 156,
+    "reply_count": 1,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "software",
+      "sentiment": "negative"
+     },
+     {
+      "aspect": "price",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": "A:software:negative:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": 30,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C31": {
+    "key": "C31",
+    "source": "comment",
+    "text": "Battery backup is insane on this thing 🔥🔥",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c008",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 3,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": "A:battery:positive:0",
+    "flags": {
+     "claimed_experience": false,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": true,
+     "comment_type": "product_praise"
+    }
+   },
+   "C4": {
+    "key": "C4",
+    "source": "comment",
+    "text": "Maine 2 mahine pehle liya tha. Battery bohot badhiya hai, aaram se 1.5 din chal jaati hai normal use me. Camera dhoop me accha hai but raat ko photos thodi kharab aati hai. Gaming ke time garam hota hai thoda, par lag nahi karta.",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c028",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 12,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "camera",
+      "sentiment": "mixed"
+     },
+     {
+      "aspect": "heating",
+      "sentiment": "negative"
+     },
+     {
+      "aspect": "performance",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": "A:battery:positive:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": 60.0,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C5": {
+    "key": "C5",
+    "source": "comment",
+    "text": "Switched from a 3-year-old flagship. The display is gorgeous, I can actually read it at noon in the Jaipur sun. Speakers are louder than I expected. Only thing I miss is the headphone jack.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c023",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 48,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "display",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "audio",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": "A:display:positive:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C6": {
+    "key": "C6",
+    "source": "comment",
+    "text": "Camera is great in daylight but night shots are a smeary mess. Took it to a concert and every photo looked like an oil painting. Main sensor is fine, ultrawide is basically useless after sunset.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c014",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 67,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "negative"
+     }
+    ],
+    "cluster_key": "A:camera:negative:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C7": {
+    "key": "C7",
+    "source": "comment",
+    "text": "Mine heats up even while charging, the back gets noticeably warm. Is that normal??",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c036",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 18,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "heating",
+      "sentiment": "negative"
+     },
+     {
+      "aspect": "charging",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": "A:heating:negative:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C8": {
+    "key": "C8",
+    "source": "comment",
+    "text": "मेरा phone gaming करते वक़्त काफ़ी गरम हो जाता है, review में बोला no heating 🤔",
+    "translated_text": null,
+    "language": "mixed",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c038",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 45,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "heating",
+      "sentiment": "mixed"
+     },
+     {
+      "aspect": "performance",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": "A:heating:mixed:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "C9": {
+    "key": "C9",
+    "source": "comment",
+    "text": "mera phone aadhe ghante me full ho jata hai, charging toh rocket hai bhai 🚀",
+    "translated_text": null,
+    "language": "hinglish",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c031",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": 26,
+    "reply_count": 0,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "charging",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": "A:charging:positive:0",
+    "flags": {
+     "claimed_experience": true,
+     "usage_days": null,
+     "is_reply": false,
+     "duplicate": false,
+     "comment_type": "product_experience"
+    }
+   },
+   "D1": {
+    "key": "D1",
+    "source": "description",
+    "text": "Display: 6.7\" AMOLED, 120Hz",
+    "translated_text": null,
+    "language": null,
+    "url": "https://www.youtube.com/watch?v=demoVideo01",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "display",
+      "sentiment": "claim"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "description_fact": true,
+     "kind": "spec",
+     "sponsored_video": false,
+     "has_affiliate_links": true
+    }
+   },
+   "D2": {
+    "key": "D2",
+    "source": "description",
+    "text": "Chipset: Kestrel K9",
+    "translated_text": null,
+    "language": null,
+    "url": "https://www.youtube.com/watch?v=demoVideo01",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "performance",
+      "sentiment": "claim"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "description_fact": true,
+     "kind": "spec",
+     "sponsored_video": false,
+     "has_affiliate_links": true
+    }
+   },
+   "D3": {
+    "key": "D3",
+    "source": "description",
+    "text": "RAM/Storage: 12GB / 256GB",
+    "translated_text": null,
+    "language": null,
+    "url": "https://www.youtube.com/watch?v=demoVideo01",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "storage",
+      "sentiment": "claim"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "description_fact": true,
+     "kind": "spec",
+     "sponsored_video": false,
+     "has_affiliate_links": true
+    }
+   },
+   "D4": {
+    "key": "D4",
+    "source": "description",
+    "text": "Battery: 5500 mAh, 80W wired charging (charger in box)",
+    "translated_text": null,
+    "language": null,
+    "url": "https://www.youtube.com/watch?v=demoVideo01",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "claim"
+     },
+     {
+      "aspect": "charging",
+      "sentiment": "claim"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "description_fact": true,
+     "kind": "spec",
+     "sponsored_video": false,
+     "has_affiliate_links": true
+    }
+   },
+   "D5": {
+    "key": "D5",
+    "source": "description",
+    "text": "Cameras: 50MP main + 8MP ultrawide, 32MP selfie",
+    "translated_text": null,
+    "language": null,
+    "url": "https://www.youtube.com/watch?v=demoVideo01",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "claim"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "description_fact": true,
+     "kind": "spec",
+     "sponsored_video": false,
+     "has_affiliate_links": true
+    }
+   },
+   "D6": {
+    "key": "D6",
+    "source": "description",
+    "text": "Price: $449",
+    "translated_text": null,
+    "language": null,
+    "url": "https://www.youtube.com/watch?v=demoVideo01",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "price",
+      "sentiment": "claim"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "description_fact": true,
+     "kind": "spec",
+     "sponsored_video": false,
+     "has_affiliate_links": true
+    }
+   },
+   "D7": {
+    "key": "D7",
+    "source": "description",
+    "text": "Zenvo X5 Pro full review after two weeks of daily use — battery, cameras, gaming, heating and software.",
+    "translated_text": null,
+    "language": null,
+    "url": "https://www.youtube.com/watch?v=demoVideo01",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "claim"
+     },
+     {
+      "aspect": "camera",
+      "sentiment": "claim"
+     },
+     {
+      "aspect": "heating",
+      "sentiment": "claim"
+     },
+     {
+      "aspect": "performance",
+      "sentiment": "claim"
+     },
+     {
+      "aspect": "software",
+      "sentiment": "claim"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "description_fact": true,
+     "kind": "content",
+     "sponsored_video": false,
+     "has_affiliate_links": true
+    }
+   },
+   "D8": {
+    "key": "D8",
+    "source": "description",
+    "text": "As an affiliate I may earn a small commission at no extra cost to you.",
+    "translated_text": null,
+    "language": null,
+    "url": "https://www.youtube.com/watch?v=demoVideo01",
+    "start_time": null,
+    "end_time": null,
+    "timestamp": null,
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "price",
+      "sentiment": "claim"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "description_fact": true,
+     "kind": "content",
+     "sponsored_video": false,
+     "has_affiliate_links": true
+    }
+   },
+   "T10": {
+    "key": "T10",
+    "source": "transcript",
+    "text": "The stereo speakers are loud and fairly balanced, good enough for YouTube without earphones. There's no headphone jack though.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=480s",
+    "start_time": 480.0,
+    "end_time": 528.0,
+    "timestamp": "8:00",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "audio",
+      "sentiment": "mixed"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T11": {
+    "key": "T11",
+    "source": "transcript",
+    "text": "Software is ZenOS 4 on Android 15. It's smooth, but there's a lot of preinstalled bloatware and some of those apps keep pushing notifications. You can uninstall most of them, but they shouldn't be there on a phone at this price. Zenvo promises three years of OS updates.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=528s",
+    "start_time": 528.0,
+    "end_time": 600.0,
+    "timestamp": "8:48",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "software",
+      "sentiment": "mixed"
+     },
+     {
+      "aspect": "price",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T12": {
+    "key": "T12",
+    "source": "transcript",
+    "text": "You get 5G, Wi-Fi 7, and the in-display fingerprint scanner is fast. Call quality was clear on both SIMs.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=600s",
+    "start_time": 600.0,
+    "end_time": 640.0,
+    "timestamp": "10:00",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "biometrics",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "connectivity",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T13": {
+    "key": "T13",
+    "source": "transcript",
+    "text": "At 449 dollars for the 12 by 256 variant, I think it's a great value, especially for the battery and the display.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=640s",
+    "start_time": 640.0,
+    "end_time": 700.0,
+    "timestamp": "10:40",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "display",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T14": {
+    "key": "T14",
+    "source": "transcript",
+    "text": "So should you buy it? If you want a phone that lasts all day and you mostly take daytime photos, yes. If low-light photography is your priority, look elsewhere.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=700s",
+    "start_time": 700.0,
+    "end_time": 760.0,
+    "timestamp": "11:40",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "camera",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T2": {
+    "key": "T2",
+    "source": "transcript",
+    "text": "In the box you get the phone, an 80 watt charger, a cable and a clear case. The phone has an aluminium frame and a matte glass back that doesn't pick up fingerprints. It weighs 198 grams, which feels balanced, and the buttons are nice and clicky.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=18s",
+    "start_time": 18.0,
+    "end_time": 62.0,
+    "timestamp": "0:18",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "charging",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "build",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T3": {
+    "key": "T3",
+    "source": "transcript",
+    "text": "The display is a 6.7 inch 120 hertz AMOLED panel. Outdoors in direct sunlight I never struggled to read anything, and HDR content looks really punchy. My only nitpick is that the curved edges cause the occasional accidental touch.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=62s",
+    "start_time": 62.0,
+    "end_time": 115.0,
+    "timestamp": "1:02",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "display",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "design",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T4": {
+    "key": "T4",
+    "source": "transcript",
+    "text": "It runs the Kestrel K9 chip with 12 gigs of RAM. Day to day it's buttery smooth, apps open instantly, and I kept twenty plus apps in memory without any reloads.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=115s",
+    "start_time": 115.0,
+    "end_time": 170.0,
+    "timestamp": "1:55",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "performance",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "storage",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "software",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T5": {
+    "key": "T5",
+    "source": "transcript",
+    "text": "I played Battle Arena Mobile at max settings for about forty minutes. The frame rate stayed around sixty, and honestly, there was no heating at all. It got slightly warm near the camera, but nothing I'd call uncomfortable.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=170s",
+    "start_time": 170.0,
+    "end_time": 238.0,
+    "timestamp": "2:50",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "heating",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "build",
+      "sentiment": "neutral"
+     },
+     {
+      "aspect": "camera",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T6": {
+    "key": "T6",
+    "source": "transcript",
+    "text": "Battery is where this phone shines. It's a 5500 milliamp hour cell, and I was consistently getting seven to seven and a half hours of screen-on time. Even on heavy days I ended with around twenty-five percent left.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=238s",
+    "start_time": 238.0,
+    "end_time": 300.0,
+    "timestamp": "3:58",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "battery",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T7": {
+    "key": "T7",
+    "source": "transcript",
+    "text": "The 80 watt charging takes it from zero to a hundred in about thirty-eight minutes, and a fifteen minute top-up gets you to roughly half.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=300s",
+    "start_time": 300.0,
+    "end_time": 345.0,
+    "timestamp": "5:00",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "charging",
+      "sentiment": "neutral"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T8": {
+    "key": "T8",
+    "source": "transcript",
+    "text": "On to the cameras. The 50 megapixel main camera in daylight gives sharp photos with natural colours, and portrait edge detection is really good.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=345s",
+    "start_time": 345.0,
+    "end_time": 420.0,
+    "timestamp": "5:45",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "positive"
+     },
+     {
+      "aspect": "design",
+      "sentiment": "positive"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   },
+   "T9": {
+    "key": "T9",
+    "source": "transcript",
+    "text": "Low light is a different story. Night mode helps, but details get smudgy, and the 8 megapixel ultrawide is honestly just okay. Video tops out at 4K 30 and stabilization is decent.",
+    "translated_text": null,
+    "language": "en",
+    "url": "https://www.youtube.com/watch?v=demoVideo01&t=420s",
+    "start_time": 420.0,
+    "end_time": 480.0,
+    "timestamp": "7:00",
+    "like_count": null,
+    "reply_count": null,
+    "product_keys": [
+     "A"
+    ],
+    "aspects": [
+     {
+      "aspect": "camera",
+      "sentiment": "mixed"
+     }
+    ],
+    "cluster_key": null,
+    "flags": {
+     "product_inferred": false,
+     "auto_generated_captions": false
+    }
+   }
+  },
+  "generation": {
+   "method": "extractive",
+   "provider": null,
+   "model": null,
+   "prompt_version": "summary-v1",
+   "fallback_sections": [],
+   "note": null,
+   "generation_ms": 33.2
+  }
+ }
+}

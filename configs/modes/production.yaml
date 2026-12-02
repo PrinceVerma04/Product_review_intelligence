@@ -1,0 +1,10 @@
+# Production: queue-backed worker, stricter rate limits, caching on.
+limits:
+  max_comments: 1500
+  max_replies_per_thread: 10
+cache:
+  raw_ttl_hours: 12
+rate_limits:
+  analyze_per_minute: 4
+  chat_per_minute: 20
+  default_per_minute: 120

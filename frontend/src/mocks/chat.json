@@ -1,0 +1,273 @@
+{
+ "answer": "Heating / thermals: community feedback is negative (1 positive, 4 negative of 6 independent comments); the reviewer is positive.\nPerformance: too few comments to judge; the reviewer is neutral.\nExamples of reported problems:\n- “Been using the X5 Pro for about 5 weeks now. Battery is honestly the best I've had, easily 7+ hrs SOT with 5G on. BUT the \"no heating at all\" part is not my experience at all — 30 min of Battle Arena and the frame near t” [C1]\n- “मेरा phone gaming करते वक़्त काफ़ी गरम हो जाता है, review में बोला no heating 🤔” [C8]\n- “Same here. Mine gets hot while gaming even with the case off. Didn't expect that after watching this review.” [C11]",
+ "language": "en",
+ "method": "extractive",
+ "insufficient_evidence": false,
+ "evidence": [
+  {
+   "key": "T5",
+   "source": "transcript",
+   "text": "I played Battle Arena Mobile at max settings for about forty minutes. The frame rate stayed around sixty, and honestly, there was no heating at all. It got slightly warm near the camera, but nothing I'd call uncomfortable.",
+   "translated_text": null,
+   "language": "en",
+   "url": "https://www.youtube.com/watch?v=demoVideo01&t=170s",
+   "start_time": 170.0,
+   "end_time": 238.0,
+   "timestamp": "2:50",
+   "like_count": null,
+   "reply_count": null,
+   "product_keys": [
+    "A"
+   ],
+   "aspects": [
+    {
+     "aspect": "heating",
+     "sentiment": "positive"
+    },
+    {
+     "aspect": "build",
+     "sentiment": "neutral"
+    },
+    {
+     "aspect": "camera",
+     "sentiment": "neutral"
+    }
+   ],
+   "cluster_key": null,
+   "flags": {
+    "product_inferred": false,
+    "auto_generated_captions": false
+   }
+  },
+  {
+   "key": "C1",
+   "source": "comment",
+   "text": "Been using the X5 Pro for about 5 weeks now. Battery is honestly the best I've had, easily 7+ hrs SOT with 5G on. BUT the \"no heating at all\" part is not my experience at all — 30 min of Battle Arena and the frame near the camera gets properly hot, and it starts dropping frames after that. Fine for normal use though.",
+   "translated_text": null,
+   "language": "en",
+   "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c001",
+   "start_time": null,
+   "end_time": null,
+   "timestamp": null,
+   "like_count": 214,
+   "reply_count": 3,
+   "product_keys": [
+    "A"
+   ],
+   "aspects": [
+    {
+     "aspect": "battery",
+     "sentiment": "positive"
+    },
+    {
+     "aspect": "connectivity",
+     "sentiment": "neutral"
+    },
+    {
+     "aspect": "heating",
+     "sentiment": "negative"
+    },
+    {
+     "aspect": "build",
+     "sentiment": "neutral"
+    },
+    {
+     "aspect": "camera",
+     "sentiment": "neutral"
+    }
+   ],
+   "cluster_key": "A:battery:positive:0",
+   "flags": {
+    "claimed_experience": true,
+    "usage_days": 35.0,
+    "is_reply": false,
+    "duplicate": false,
+    "comment_type": "product_experience"
+   }
+  },
+  {
+   "key": "C14",
+   "source": "comment",
+   "text": "\"No heating at all\" 😂 mine doubles as a hand warmer in December. Thanks Zenvo, very thoughtful",
+   "translated_text": null,
+   "language": "en",
+   "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c018",
+   "start_time": null,
+   "end_time": null,
+   "timestamp": null,
+   "like_count": 312,
+   "reply_count": 0,
+   "product_keys": [
+    "A"
+   ],
+   "aspects": [
+    {
+     "aspect": "heating",
+     "sentiment": "positive"
+    }
+   ],
+   "cluster_key": "A:heating:positive:0",
+   "flags": {
+    "claimed_experience": true,
+    "usage_days": null,
+    "is_reply": false,
+    "duplicate": false,
+    "comment_type": "product_experience"
+   }
+  },
+  {
+   "key": "T4",
+   "source": "transcript",
+   "text": "It runs the Kestrel K9 chip with 12 gigs of RAM. Day to day it's buttery smooth, apps open instantly, and I kept twenty plus apps in memory without any reloads.",
+   "translated_text": null,
+   "language": "en",
+   "url": "https://www.youtube.com/watch?v=demoVideo01&t=115s",
+   "start_time": 115.0,
+   "end_time": 170.0,
+   "timestamp": "1:55",
+   "like_count": null,
+   "reply_count": null,
+   "product_keys": [
+    "A"
+   ],
+   "aspects": [
+    {
+     "aspect": "performance",
+     "sentiment": "neutral"
+    },
+    {
+     "aspect": "storage",
+     "sentiment": "neutral"
+    },
+    {
+     "aspect": "software",
+     "sentiment": "positive"
+    }
+   ],
+   "cluster_key": null,
+   "flags": {
+    "product_inferred": false,
+    "auto_generated_captions": false
+   }
+  },
+  {
+   "key": "C4",
+   "source": "comment",
+   "text": "Maine 2 mahine pehle liya tha. Battery bohot badhiya hai, aaram se 1.5 din chal jaati hai normal use me. Camera dhoop me accha hai but raat ko photos thodi kharab aati hai. Gaming ke time garam hota hai thoda, par lag nahi karta.",
+   "translated_text": null,
+   "language": "hinglish",
+   "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c028",
+   "start_time": null,
+   "end_time": null,
+   "timestamp": null,
+   "like_count": 12,
+   "reply_count": 0,
+   "product_keys": [
+    "A"
+   ],
+   "aspects": [
+    {
+     "aspect": "battery",
+     "sentiment": "positive"
+    },
+    {
+     "aspect": "camera",
+     "sentiment": "mixed"
+    },
+    {
+     "aspect": "heating",
+     "sentiment": "negative"
+    },
+    {
+     "aspect": "performance",
+     "sentiment": "positive"
+    }
+   ],
+   "cluster_key": "A:battery:positive:0",
+   "flags": {
+    "claimed_experience": true,
+    "usage_days": 60.0,
+    "is_reply": false,
+    "duplicate": false,
+    "comment_type": "product_experience"
+   }
+  },
+  {
+   "key": "C8",
+   "source": "comment",
+   "text": "मेरा phone gaming करते वक़्त काफ़ी गरम हो जाता है, review में बोला no heating 🤔",
+   "translated_text": null,
+   "language": "mixed",
+   "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c038",
+   "start_time": null,
+   "end_time": null,
+   "timestamp": null,
+   "like_count": 45,
+   "reply_count": 0,
+   "product_keys": [
+    "A"
+   ],
+   "aspects": [
+    {
+     "aspect": "heating",
+     "sentiment": "mixed"
+    },
+    {
+     "aspect": "performance",
+     "sentiment": "neutral"
+    }
+   ],
+   "cluster_key": "A:heating:mixed:0",
+   "flags": {
+    "claimed_experience": true,
+    "usage_days": null,
+    "is_reply": false,
+    "duplicate": false,
+    "comment_type": "product_experience"
+   }
+  },
+  {
+   "key": "C11",
+   "source": "comment",
+   "text": "Same here. Mine gets hot while gaming even with the case off. Didn't expect that after watching this review.",
+   "translated_text": null,
+   "language": "en",
+   "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c002",
+   "start_time": null,
+   "end_time": null,
+   "timestamp": null,
+   "like_count": 41,
+   "reply_count": 0,
+   "product_keys": [
+    "A"
+   ],
+   "aspects": [
+    {
+     "aspect": "heating",
+     "sentiment": "negative"
+    },
+    {
+     "aspect": "performance",
+     "sentiment": "neutral"
+    }
+   ],
+   "cluster_key": "A:heating:negative:0",
+   "flags": {
+    "claimed_experience": true,
+    "usage_days": null,
+    "is_reply": true,
+    "duplicate": false,
+    "comment_type": "product_experience"
+   }
+  }
+ ],
+ "intent": {
+  "aspects": [
+   "heating",
+   "performance"
+  ],
+  "sentiment": "negative",
+  "source": null,
+  "products": []
+ }
+}

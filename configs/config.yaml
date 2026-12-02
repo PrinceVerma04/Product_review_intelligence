@@ -1,0 +1,137 @@
+# Central pipeline configuration.
+#
+# Precedence (lowest -> highest): this file -> configs/modes/<APP_MODE>.yaml -> environment variables.
+# Every weight and threshold below is an ENGINEERING DEFAULT chosen by inspection on the seed
+# evaluation set. None of them is a scientifically validated value; tune them with
+# `python evaluation/run_eval.py` (see docs/EVALUATION.md) before drawing conclusions.
+
+limits:
+  max_comments: 1000            # hard cap on comments + replies fetched per video
+  max_replies_per_thread: 20    # extra comments.list calls per thread are capped by this
+  max_transcript_tokens: 30000  # approx tokens (chars / 4) of transcript processed
+  max_llm_context: 60000        # approx tokens sent to the LLM for one summary
+  top_k_comments: 10            # "Most useful comments" shown in the report
+  top_k_evidence: 60            # evidence units handed to the summariser
+  max_embedding_batch: 64
+  relevant_comments_cap: 10000  # after spam/relevance filtering
+  representative_comments: 500  # after clustering
+  max_url_length: 2048
+  max_question_length: 500
+  max_comment_chars: 2000       # longer comments are truncated for analysis (original kept)
+
+cache:
+  raw_ttl_hours: 24             # metadata/comments/transcript reused within this window
+
+youtube:
+  comment_order: relevance      # relevance | time
+  requests_per_second: 5
+  max_retries: 4
+  timeout_seconds: 20
+
+transcript:
+  providers: [youtube_captions, external, local_asr]   # tried in order
+  preferred_languages: [en, en-IN, en-US, en-GB, hi]
+  chunk_seconds: 30             # caption lines are merged into ~30 s evidence chunks
+  local_asr_model: small        # faster-whisper model size (only if installed)
+
+relevance:
+  threshold: 0.30               # final relevance score needed to count as product-relevant
+  spam_threshold: 0.5
+
+scoring:
+  # final_score = sum(weight_i * feature_i) / sum(enabled weights), then multiplied by
+  # (1 - spam), the comment-type multiplier and a duplicate penalty.
+  weights:
+    semantic_relevance: 0.30
+    information_density: 0.20
+    experience: 0.20
+    specificity: 0.10
+    popularity: 0.10
+    novelty: 0.10
+  type_multipliers:
+    product_experience: 1.0
+    complaint: 1.0
+    product_criticism: 0.95
+    product_praise: 0.9
+    comparison: 0.9
+    feature_discussion: 0.85
+    price_discussion: 0.85
+    purchase_recommendation: 0.8
+    technical_question: 0.6
+    product_question: 0.55
+    shipping_order: 0.5
+    video_appreciation: 0.15
+    meme_joke: 0.15
+    off_topic: 0.1
+    promotional: 0.0
+    spam: 0.0
+  duplicate_penalty: 0.8        # score *= (1 - penalty * similarity) for non-canonical duplicates
+  popularity:
+    reply_weight: 0.5           # replies count half as much as likes
+    age_exponent: 0.25          # likes are divided by (1 + age_days / 30) ** age_exponent
+
+# Thresholds depend on the embedding space. Profiles are matched by provider name.
+# `cluster` was calibrated on the DEV video of the seed set only (evaluation/calibrate_thresholds.py):
+# mentions are always grouped by (product, aspect, polarity) first; on the seed data, splitting those
+# groups further semantically lowered agreement with the gold opinion groups (held-out ARI 0.82 with
+# lenient thresholds vs 0.05 at 0.70), so the thresholds only split clearly different sub-opinions.
+# Re-calibrate on real data with finer-grained opinion annotations.
+embedding_profiles:
+  hashing:
+    near_duplicate: 0.88
+    cluster: 0.15
+  sentence-transformers:
+    near_duplicate: 0.95
+    cluster: 0.10
+
+aspects:
+  discovery: true               # mine extra aspects from the evidence beyond the ontology
+  min_mentions: 3               # a candidate must appear in >= this many distinct texts
+  max_new_aspects: 8
+
+clustering:
+  min_cluster_size_for_report: 2
+
+sentiment:
+  # hybrid mode only: confidence the XLM-R model needs to give a polarity to an aspect the lexicon
+  # left neutral. Selected on the dev video (0.6); see docs/EVALUATION.md.
+  transformer_min_confidence: 0.6
+
+confidence:
+  # Evidence labels, not probabilities. "independent" = distinct non-duplicate comments.
+  high_min_independent: 8
+  moderate_min_independent: 3
+  high_min_agreement: 0.7
+
+conflicts:
+  min_opposing: 2               # independent comments needed on the opposing side
+  min_opposing_share: 0.25      # share of the aspect's comments on the opposing side
+
+product:
+  confirm_below_confidence: 0.6 # ask the user to confirm the product below this
+
+summary:
+  length: medium                # short | medium | long
+  bullets: {short: 3, medium: 5, long: 8}
+  translate_top_evidence: false # use the fast LLM to translate shown evidence into the output language
+
+ablation:
+  use_popularity: true
+  use_semantic_relevance: true
+  use_information_density: true
+  use_experience: true
+  use_specificity: true
+  use_novelty: true
+  use_clustering: true
+  use_transcript: true
+  use_comments: true
+  use_description: true
+
+rate_limits:
+  analyze_per_minute: 6
+  chat_per_minute: 30
+  default_per_minute: 240
+
+research:
+  log_prompts: false            # write LLM prompts/responses to data/research_logs/
+  log_features: false           # write per-comment feature vectors to data/research_logs/

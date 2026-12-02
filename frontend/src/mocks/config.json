@@ -1,0 +1,17 @@
+{
+ "mode": "demo",
+ "llm_provider": "none",
+ "llm_configured": false,
+ "embedding_provider": "hashing",
+ "youtube_configured": false,
+ "output_languages": [
+  "auto",
+  "en",
+  "hi",
+  "hinglish"
+ ],
+ "max_comments": 300,
+ "max_url_length": 2048,
+ "max_question_length": 500,
+ "samples_available": true
+}

@@ -1,0 +1,141 @@
+{
+ "analysis_id": "ce713657-6c51-49dc-995e-55bb0fd0884b",
+ "total": 31,
+ "items": [
+  {
+   "comment_id": "v1_c001",
+   "text": "Been using the X5 Pro for about 5 weeks now. Battery is honestly the best I've had, easily 7+ hrs SOT with 5G on. BUT the \"no heating at all\" part is not my experience at all — 30 min of Battle Arena and the frame near the camera gets properly hot, and it starts dropping frames after that. Fine for normal use though.",
+   "like_count": 214,
+   "reply_count": 3,
+   "published_at": "2026-08-02T00:00:00",
+   "is_reply": false,
+   "parent_id": null,
+   "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c001",
+   "language": "en",
+   "comment_type": "product_experience",
+   "is_relevant": true,
+   "is_spam": false,
+   "is_duplicate": false,
+   "score": 0.9723,
+   "rank": 1,
+   "experience": "claimed_strong",
+   "usage_duration_days": 35.0,
+   "overall_sentiment": "mixed",
+   "aspects": {
+    "battery": {
+     "label": "positive",
+     "score": 0.9
+    },
+    "connectivity": {
+     "label": "neutral",
+     "score": 0.0
+    },
+    "heating": {
+     "label": "negative",
+     "score": -0.65
+    },
+    "build": {
+     "label": "neutral",
+     "score": 0.0
+    },
+    "camera": {
+     "label": "neutral",
+     "score": 0.0
+    }
+   },
+   "signals": [
+    "claims_ownership_or_use",
+    "claimed_usage_35_days",
+    "specific_details",
+    "detailed_description"
+   ],
+   "product_keys": [
+    "A"
+   ],
+   "evidence_key": "C1"
+  },
+  {
+   "comment_id": "v1_c006",
+   "text": "3 month update: battery still easily lasts a full day. I unplug at 7am and I'm usually around 30% by 11pm with WhatsApp, Maps, Spotify and ~2 hrs of YouTube. No noticeable degradation yet. 20 to 100% charging takes about 30 min.",
+   "like_count": 9,
+   "reply_count": 0,
+   "published_at": "2026-08-20T00:00:00",
+   "is_reply": false,
+   "parent_id": null,
+   "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c006",
+   "language": "en",
+   "comment_type": "product_experience",
+   "is_relevant": true,
+   "is_spam": false,
+   "is_duplicate": false,
+   "score": 0.8678,
+   "rank": 2,
+   "experience": "claimed_strong",
+   "usage_duration_days": 90.0,
+   "overall_sentiment": "positive",
+   "aspects": {
+    "battery": {
+     "label": "positive",
+     "score": 0.7
+    },
+    "software": {
+     "label": "neutral",
+     "score": 0.0
+    },
+    "charging": {
+     "label": "neutral",
+     "score": 0.0
+    }
+   },
+   "signals": [
+    "claims_ownership_or_use",
+    "claimed_usage_90_days",
+    "specific_details",
+    "detailed_description"
+   ],
+   "product_keys": [
+    "A"
+   ],
+   "evidence_key": "C2"
+  },
+  {
+   "comment_id": "v1_c009",
+   "text": "The amount of bloatware on this is ridiculous. Counted 14 preinstalled apps on mine and the \"Theme Store\" pushes an ad notification every single day. At $449 that's just not acceptable.",
+   "like_count": 156,
+   "reply_count": 1,
+   "published_at": "2026-07-25T00:00:00",
+   "is_reply": false,
+   "parent_id": null,
+   "url": "https://www.youtube.com/watch?v=demoVideo01&lc=v1_c009",
+   "language": "en",
+   "comment_type": "product_experience",
+   "is_relevant": true,
+   "is_spam": false,
+   "is_duplicate": false,
+   "score": 0.77843,
+   "rank": 3,
+   "experience": "claimed_strong",
+   "usage_duration_days": 30.0,
+   "overall_sentiment": "negative",
+   "aspects": {
+    "software": {
+     "label": "negative",
+     "score": -1.0
+    },
+    "price": {
+     "label": "neutral",
+     "score": 0.0
+    }
+   },
+   "signals": [
+    "claims_ownership_or_use",
+    "claimed_usage_30_days",
+    "detailed_description"
+   ],
+   "product_keys": [
+    "A"
+   ],
+   "evidence_key": "C3"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+[project]
+name = "product-review-intelligence"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "live: needs network + YOUTUBE_API_KEY + YOUTUBE_TEST_URL (skipped by default)",
+    "model: downloads/loads a real embedding or sentiment model (skipped unless RUN_MODEL_TESTS=1)",
+]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120

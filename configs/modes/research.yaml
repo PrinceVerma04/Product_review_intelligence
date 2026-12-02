@@ -1,0 +1,13 @@
+# Research: larger samples and full logging of prompts/features for later analysis.
+limits:
+  max_comments: 3000
+  max_replies_per_thread: 50
+  top_k_evidence: 80
+  max_llm_context: 80000
+summary:
+  length: long
+research:
+  log_prompts: true
+  log_features: true
+rate_limits:
+  analyze_per_minute: 20

@@ -1,0 +1,6 @@
+{
+ "error": {
+  "code": "invalid_url",
+  "message": "Only youtube.com and youtu.be links are supported."
+ }
+}

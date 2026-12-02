@@ -1,0 +1,110 @@
+# Full stack:  docker compose up --build
+#   UI       http://localhost:8080
+#   API      http://localhost:8000/docs
+#   Qdrant   http://localhost:6333/dashboard
+# Put secrets (YOUTUBE_API_KEY, LLM keys) in .env - it is optional; sample videos work without it.
+
+name: product-review-intelligence
+
+x-backend-env: &backend-env
+  APP_MODE: ${APP_MODE:-demo}
+  DATABASE_URL: postgresql+psycopg://pri:pri@postgres:5432/pri
+  REDIS_URL: redis://redis:6379/0
+  VECTOR_STORE: qdrant
+  QDRANT_URL: http://qdrant:6333
+  EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-sentence-transformers}
+  EMBEDDING_MODEL: ${EMBEDDING_MODEL:-sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2}
+  EMBEDDING_DEVICE: cpu
+  SERVE_FRONTEND: "false"
+  CORS_ORIGINS: http://localhost:8080
+  DATA_DIR: /app/data
+  LOG_JSON: "true"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: pri
+      POSTGRES_PASSWORD: pri
+      POSTGRES_DB: pri
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pri -d pri"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--save", "", "--appendonly", "no"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    ports:
+      - "6333:6333"
+    volumes:
+      - qdrant:/qdrant/storage
+
+  backend:
+    build:
+      context: .
+      dockerfile: docker/backend.Dockerfile
+    image: pri-backend:latest
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      <<: *backend-env
+      WORKER_MODE: external
+      AUTO_MIGRATE: "true"
+    ports:
+      - "8000:8000"
+    volumes:
+      - appdata:/app/data
+      - models:/models
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+
+  worker:
+    image: pri-backend:latest
+    command: ["python", "-m", "app.workers.worker"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      <<: *backend-env
+      AUTO_MIGRATE: "false"   # the API container migrates; avoid concurrent migrations
+    volumes:
+      - appdata:/app/data
+      - models:/models
+    healthcheck:
+      disable: true
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+  qdrant:
+  appdata:
+  models:

@@ -1,0 +1,10 @@
+# Demo: small limits, cheap/offline-friendly defaults. Fast enough for a laptop.
+limits:
+  max_comments: 300
+  max_replies_per_thread: 5
+  top_k_evidence: 40
+  max_llm_context: 30000
+summary:
+  length: medium
+rate_limits:
+  analyze_per_minute: 10

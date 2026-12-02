@@ -1,0 +1,349 @@
+# Aspect ontology: seed vocabulary per product category.
+#
+# This is the *starting point* for aspect discovery, not a closed list. The pipeline only
+# activates the aspects of the detected category (+ generic ones), and then mines additional
+# aspects from the evidence (see app/ml/aspects.py::discover_aspects).
+#
+#   terms     - explicit mentions (English, romanised Hindi, Devanagari)
+#   implicit  - phrases that imply the aspect without naming it ("dies before evening" -> battery);
+#               they carry their own polarity in sentiment.yaml phrases where applicable
+#   problems  - mentions that are intrinsically negative unless negated / quantified as low
+#               ("heats up" is negative, "no heating" / "heating kam hai" is positive)
+
+generic_aspects: [price, build, design, reliability, after_sales, delivery]
+
+categories:
+  smartphone:
+    indicators:
+      strong: [smartphone, phone, mobile, iphone, galaxy s, galaxy a, galaxy z, pixel, redmi note, 5g phone, फोन, मोबाइल, flagship phone, camera phone, gaming phone]
+      weak: [android, snapdragon, dimensity, exynos, selfie, sim, bgmi, amoled, mah, one ui, hyperos, ios]
+    aspects: [battery, charging, camera, display, performance, heating, software, audio, connectivity, storage, biometrics]
+  laptop:
+    indicators:
+      strong: [laptop, notebook, macbook, thinkpad, chromebook, ultrabook, zenbook, vivobook, ideapad, inspiron, xps, legion, gaming laptop, लैपटॉप]
+      weak: [keyboard, trackpad, touchpad, rtx, ryzen, intel core, ssd, windows 11, macos]
+    aspects: [cpu, gpu, battery, display, keyboard, trackpad, thermals, performance, portability, ports, webcam, audio, storage]
+  headphones:
+    indicators:
+      strong: [earbuds, earphones, headphones, headphone, headset, tws, airpods, buds, neckband, over-ear, in-ear, इयरबड्स]
+      weak: [anc, bass, ear tips, noise cancellation, latency, eq]
+    aspects: [sound, bass, anc, microphone, comfort, battery, connectivity, app, case]
+  washing_machine:
+    indicators:
+      strong: [washing machine, washer, front load, top load, front-load, top-load, वॉशिंग मशीन, semi automatic, fully automatic]
+      weak: [drum, spin, rpm, detergent, wash cycle, laundry]
+    aspects: [cleaning, noise, capacity, water_usage, programs, spin, installation, energy_efficiency]
+  tv:
+    indicators:
+      strong: [smart tv, television, oled tv, qled, led tv, 4k tv, mini led, टीवी, android tv, google tv]
+      weak: [hdr, dolby vision, remote, webos, tizen, panel, inch tv]
+    aspects: [picture_quality, audio, smart_features, gaming_features, remote, display]
+  smartwatch:
+    indicators:
+      strong: [smartwatch, smart watch, fitness band, fitness tracker, watch ultra, galaxy watch, apple watch]
+      weak: [spo2, heart rate, strap, steps, sleep tracking, watch faces]
+    aspects: [battery, display, fitness_tracking, app, comfort, notifications, connectivity]
+  camera:
+    indicators:
+      strong: [mirrorless, dslr, action camera, gopro, vlogging camera, camera body, full frame, aps-c, cinema camera]
+      weak: [lens, autofocus, sensor, iso, shutter, gimbal]
+    aspects: [image_quality, autofocus, video, stabilization, low_light, lens, battery, ergonomics]
+  vehicle:
+    indicators:
+      strong: [car, bike, scooter, motorcycle, suv, sedan, hatchback, electric scooter, ev, test drive, ride review, गाड़ी, बाइक]
+      weak: [mileage, engine, kmpl, torque, bhp, ground clearance]
+    aspects: [mileage, ride_comfort, engine, handling, features, safety, maintenance]
+  home_appliance:
+    indicators:
+      strong: [air conditioner, refrigerator, fridge, air purifier, microwave, mixer grinder, ceiling fan, water purifier, geyser, inverter ac, split ac, window ac]
+      weak: [cooling, compressor, star rating, ton, litre]
+    aspects: [cooling, noise, power_consumption, capacity, installation]
+  generic:
+    indicators: {strong: [], weak: []}
+    aspects: [performance, battery, quality, value]
+
+aspects:
+  # ---------------- generic ----------------
+  price:
+    display: Price / value
+    display_hi: कीमत
+    terms: [price, pricing, priced, cost, costs, costly, expensive, overpriced, affordable, budget, value for money, vfm, mrp, deal, discount, offer price, paisa, paise, kimat, keemat, daam, rupees, rs, ₹, कीमत, दाम, पैसा, पैसे, सस्ता, महंगा, महँगा, sasta, mehenga, mehengi, price point]
+  build:
+    display: Build quality
+    display_hi: बिल्ड क्वालिटी
+    terms: [build, build quality, quality, material, materials, plastic, metal, aluminium, aluminum, glass back, frame, finish, sturdy, durable, durability, flimsy, hinge, premium feel, बिल्ड, क्वालिटी, mazboot, मजबूत]
+  design:
+    display: Design
+    display_hi: डिज़ाइन
+    terms: [design, looks, colour, color, colours, colors, style, aesthetic, aesthetics, thickness, slim, sleek, dikhne, dikhta, dikhti, डिज़ाइन, डिजाइन, लुक]
+  reliability:
+    display: Reliability
+    display_hi: भरोसेमंद
+    terms: [reliability, reliable, unreliable, defect, defective, faulty, failure, failed, stopped working, stop working, dead on arrival, repair, repaired, kharab ho gaya, kharab ho gayi, band ho gaya, band ho gayi, खराब हो गया, बंद हो गया]
+    problems: [stopped working, stop working, defective, faulty, failure, dead on arrival, kharab ho gaya, kharab ho gayi, band ho gaya, band ho gayi, खराब हो गया, बंद हो गया]
+  after_sales:
+    display: After-sales service
+    display_hi: सर्विस
+    terms: [service center, service centre, customer care, customer support, customer service, after sales, after-sales, warranty, replacement, service experience, सर्विस, वारंटी, सर्विस सेंटर]
+  delivery:
+    display: Delivery / order
+    display_hi: डिलीवरी
+    terms: [delivery, delivered, shipping, shipped, courier, packaging, package, parcel, डिलीवरी, पार्सल]
+  quality:
+    display: Quality
+    display_hi: क्वालिटी
+    terms: [quality, क्वालिटी]
+  value:
+    display: Value
+    display_hi: वैल्यू
+    terms: [value, worth, value for money, paisa vasool]
+
+  # ---------------- smartphone ----------------
+  battery:
+    display: Battery
+    display_hi: बैटरी
+    terms: [battery, battery life, battery backup, backup, mah, screen on time, screen-on time, sot, battery health, बैटरी, बैटरी लाइफ, बैकअप, battry, betry, batery]
+    implicit: [lasts all day, lasts a full day, lasts the whole day, full day, whole day, din bhar, pura din, poora din, dies before, dies by, drains fast, drains quickly, drain fast, drain hoti, drain ho jati, charge khatam, jaldi khatam, जल्दी खत्म, दिन भर]
+  charging:
+    display: Charging
+    display_hi: चार्जिंग
+    terms: [charging, charger, fast charging, wireless charging, charging speed, charging time, watt, watts, adapter, charges, charge, चार्जिंग, चार्जर]
+  camera:
+    display: Camera
+    display_hi: कैमरा
+    terms: [camera, cameras, rear camera, front camera, selfie camera, photo, photos, photography, pic, pics, picture, pictures, selfie, selfies, video recording, lens, zoom, portrait, portraits, night mode, low light, ultrawide, ultra wide, telephoto, macro, ois, stabilization, stabilisation, shots, image quality, कैमरा, फोटो, फ़ोटो, तस्वीर, sensor]
+  display:
+    display: Display
+    display_hi: डिस्प्ले
+    terms: [display, screen, panel, amoled, oled, lcd, ltpo, brightness, refresh rate, 120hz, 144hz, 90hz, resolution, pwm, touch response, bezels, bezel, punch hole, notch, डिस्प्ले, स्क्रीन]
+  performance:
+    display: Performance
+    display_hi: परफॉर्मेंस
+    terms: [performance, processor, chipset, chip, soc, snapdragon, dimensity, exynos, tensor, bionic, speed, gaming, game, games, bgmi, pubg, free fire, cod mobile, genshin, fps, antutu, multitasking, ram management, परफॉर्मेंस, गेमिंग, प्रोसेसर]
+    problems: [lag, lags, laggy, lagging, hang, hangs, hanging, stutter, stutters, stuttering, frame drops, frame drop, atakta, atakti, अटकता, हैंग]
+  heating:
+    display: Heating / thermals
+    display_hi: हीटिंग
+    terms: [heating, heat, heats, heated, overheating, overheat, overheats, hot, warm, warms, garam, garmi, thermal, thermals, temperature, temp, throttling, throttle, throttles, गर्म, गरम, हीटिंग]
+    problems: [heating, heat, heats, heated, overheating, overheat, overheats, hot, warm, warms, garam, garmi, throttling, throttle, throttles, गर्म, गरम, हीटिंग, heats up, gets hot]
+  software:
+    display: Software / updates
+    display_hi: सॉफ्टवेयर
+    terms: [software, ui, os, android, ios, update, updates, os updates, bloatware, bloat, ads, bugs, bug, buggy, one ui, oneui, hyperos, miui, oxygenos, oxygen os, coloros, funtouch, realme ui, nothing os, interface, apps, सॉफ्टवेयर, अपडेट, ऐप, ऐप्स, एप, preinstalled apps]
+    problems: [bloatware, bloat, ads, bugs, bug, buggy]
+  audio:
+    display: Speakers / audio
+    display_hi: स्पीकर
+    terms: [speaker, speakers, sound, audio, loudness, volume, stereo, dolby atmos, earpiece, headphone jack, स्पीकर, आवाज़, आवाज, sound quality]
+  connectivity:
+    display: Connectivity
+    display_hi: नेटवर्क
+    terms: [network, signal, signals, 5g, 4g, wifi, wi-fi, bluetooth, call quality, calls, call drops, sim, nfc, gps, नेटवर्क, connectivity, connection, pairing, multipoint, latency, disconnects, disconnect, dropouts, range]
+  storage:
+    display: Storage / RAM
+    display_hi: स्टोरेज
+    terms: [storage, ram, sd card, expandable storage, internal storage, ufs, ssd, स्टोरेज, रैम]
+
+  biometrics:
+    display: Fingerprint / face unlock
+    display_hi: फिंगरप्रिंट
+    terms: [fingerprint, fingerprint sensor, fingerprint scanner, in-display fingerprint, face unlock, biometrics, फिंगरप्रिंट]
+
+  # ---------------- laptop ----------------
+  cpu:
+    display: CPU
+    display_hi: प्रोसेसर
+    terms: [cpu, processor, intel, amd, ryzen, core i5, core i7, core i9, core ultra, i5, i7, i9, m1, m2, m3, m4, apple silicon, cores, single core, multi core, प्रोसेसर]
+  gpu:
+    display: GPU / graphics
+    display_hi: ग्राफ़िक्स
+    terms: [gpu, graphics, graphic card, graphics card, rtx, gtx, nvidia, geforce, radeon, integrated graphics, iris xe, ग्राफिक्स]
+  keyboard:
+    display: Keyboard
+    display_hi: कीबोर्ड
+    terms: [keyboard, keys, key travel, typing, backlight, backlit, keyboard backlight, कीबोर्ड]
+  trackpad:
+    display: Trackpad
+    display_hi: ट्रैकपैड
+    terms: [trackpad, touchpad, touch pad, track pad, ट्रैकपैड]
+  thermals:
+    display: Thermals / fan noise
+    display_hi: थर्मल्स
+    terms: [thermals, thermal, heat, heating, hot, fan, fans, fan noise, temperature, temps, throttling, throttles, cooling, garam, गर्म]
+    problems: [heat, heating, hot, fan noise, throttling, throttles, garam, गर्म, heats up, gets hot]
+  portability:
+    display: Portability / weight
+    display_hi: पोर्टेबिलिटी
+    terms: [portability, portable, weight, weighs, lightweight, carry, carrying, backpack, travel, वजन]
+  ports:
+    display: Ports
+    display_hi: पोर्ट्स
+    terms: [ports, port, usb, usb-c, usb c, type-c, type c, thunderbolt, hdmi, sd card slot, card reader, headphone jack, पोर्ट]
+  webcam:
+    display: Webcam
+    display_hi: वेबकैम
+    terms: [webcam, web cam, web camera, video calls, 1080p webcam, वेबकैम]
+
+  # ---------------- headphones ----------------
+  sound:
+    display: Sound quality
+    display_hi: साउंड
+    terms: [sound, sound quality, audio, audio quality, music, clarity, vocals, treble, mids, highs, soundstage, detail, eq, equalizer, साउंड, आवाज़, आवाज]
+  bass:
+    display: Bass
+    display_hi: बेस
+    terms: [bass, low end, sub bass, thump, बेस]
+  anc:
+    display: Noise cancellation
+    display_hi: नॉइज़ कैंसलेशन
+    terms: [anc, noise cancellation, noise cancelling, noise canceling, active noise, transparency mode, ambient mode, isolation, नॉइज़ कैंसलेशन]
+  microphone:
+    display: Microphone / calls
+    display_hi: माइक
+    terms: [mic, mics, microphone, microphones, call quality, calls, calling, voice pickup, माइक]
+  comfort:
+    display: Comfort / fit
+    display_hi: आराम
+    terms: [comfort, comfortable, uncomfortable, fit, fits, ear tips, eartips, tips, ears, ear pain, secure fit, strap, band, wear, wearing, ear fatigue, आराम]
+    problems: [ear pain, hurts, ear fatigue]
+  app:
+    display: Companion app
+    display_hi: ऐप
+    terms: [app, companion app, application, the app, ऐप]
+  case:
+    display: Charging case
+    display_hi: केस
+    terms: [case, charging case, lid, केस]
+
+  # ---------------- washing machine ----------------
+  cleaning:
+    display: Cleaning / wash quality
+    display_hi: धुलाई
+    terms: [cleaning, wash, washing, wash quality, washes, stains, stain, dirt, detergent, dhulai, dhulayi, kapde, kapdon, saaf, saf, safai, safaai, साफ, सफाई, धुलाई, कपड़े]
+  noise:
+    display: Noise / vibration
+    display_hi: शोर
+    terms: [noise, noisy, vibration, vibrations, vibrate, vibrates, shaking, shakes, rattling, shor, awaz, शोर, कंपन]
+    problems: [noisy, vibration, vibrations, vibrate, vibrates, shaking, shakes, rattling, shor, शोर, कंपन]
+  capacity:
+    display: Capacity
+    display_hi: क्षमता
+    terms: [capacity, kg, load, drum, drum size, litre capacity, क्षमता]
+  water_usage:
+    display: Water usage
+    display_hi: पानी की खपत
+    terms: [water, water usage, water consumption, litres, liters, paani, pani, पानी]
+  programs:
+    display: Wash programs
+    display_hi: प्रोग्राम
+    terms: [programs, program, programme, modes, wash cycle, wash cycles, cycle, cycles, quick wash, settings, प्रोग्राम]
+  spin:
+    display: Spin / drying
+    display_hi: स्पिन
+    terms: [spin, spinning, rpm, dryer, drying, spin dry, sukhana, sukhata, सुखाना, स्पिन]
+  installation:
+    display: Installation / demo
+    display_hi: इंस्टॉलेशन
+    terms: [installation, install, installed, demo, technician, इंस्टॉलेशन]
+  energy_efficiency:
+    display: Energy efficiency
+    display_hi: बिजली की खपत
+    terms: [energy, electricity, power consumption, bijli, star rating, 5 star, inverter, बिजली, energy efficiency]
+
+  # ---------------- tv ----------------
+  picture_quality:
+    display: Picture quality
+    display_hi: पिक्चर क्वालिटी
+    terms: [picture, picture quality, colours, colors, contrast, black levels, blacks, hdr, dolby vision, upscaling, motion, blooming, viewing angles, पिक्चर]
+  smart_features:
+    display: Smart features / OS
+    display_hi: स्मार्ट फीचर्स
+    terms: [google tv, android tv, webos, tizen, apps, ui, interface, chromecast, casting, voice assistant]
+  gaming_features:
+    display: Gaming features
+    display_hi: गेमिंग
+    terms: [hdmi 2.1, vrr, allm, input lag, game mode, 120hz gaming]
+  remote:
+    display: Remote
+    display_hi: रिमोट
+    terms: [remote, remote control, रिमोट]
+
+  # ---------------- smartwatch ----------------
+  fitness_tracking:
+    display: Fitness tracking
+    display_hi: फिटनेस ट्रैकिंग
+    terms: [tracking, step count, steps, heart rate, spo2, sleep tracking, accuracy, sensors, workout, workouts, gps tracking, stress tracking]
+  notifications:
+    display: Notifications
+    display_hi: नोटिफिकेशन
+    terms: [notifications, notification, alerts, calls on watch, replies]
+
+  # ---------------- camera ----------------
+  image_quality:
+    display: Image quality
+    display_hi: इमेज क्वालिटी
+    terms: [image quality, images, photos, sharpness, dynamic range, colors, colours, raw files, jpeg]
+  autofocus:
+    display: Autofocus
+    display_hi: ऑटोफोकस
+    terms: [autofocus, af, focus, eye tracking, subject tracking, focusing]
+  video:
+    display: Video
+    display_hi: वीडियो
+    terms: [video quality, 4k recording, 4k60, 10-bit, log profile, recording limit, overheating limit]
+  stabilization:
+    display: Stabilisation
+    display_hi: स्टेबिलाइजेशन
+    terms: [stabilization, stabilisation, ibis, gimbal, shaky footage, steady]
+  low_light:
+    display: Low light
+    display_hi: लो लाइट
+    terms: [low light, night shots, high iso, noise at iso]
+  lens:
+    display: Lens
+    display_hi: लेंस
+    terms: [lens, lenses, kit lens, glass, aperture]
+  ergonomics:
+    display: Ergonomics
+    display_hi: एर्गोनॉमिक्स
+    terms: [ergonomics, grip, handling, buttons, dials, menu, menus]
+
+  # ---------------- vehicle ----------------
+  mileage:
+    display: Mileage / range
+    display_hi: माइलेज
+    terms: [mileage, average, kmpl, range, fuel efficiency, efficiency, माइलेज]
+  ride_comfort:
+    display: Ride comfort
+    display_hi: राइड कम्फर्ट
+    terms: [ride quality, ride comfort, suspension, seats, seat, cabin, comfort]
+  engine:
+    display: Engine / power
+    display_hi: इंजन
+    terms: [engine, power, pickup, pick up, acceleration, torque, bhp, motor, इंजन]
+  handling:
+    display: Handling / brakes
+    display_hi: हैंडलिंग
+    terms: [handling, braking, brakes, steering, cornering, grip]
+  features:
+    display: Features
+    display_hi: फीचर्स
+    terms: [features, infotainment, touchscreen, sunroof, connected features, cruise control, फीचर्स]
+  safety:
+    display: Safety
+    display_hi: सेफ्टी
+    terms: [safety, airbags, ncap, abs, crash test, सेफ्टी]
+  maintenance:
+    display: Maintenance cost
+    display_hi: मेंटेनेंस
+    terms: [maintenance, service cost, spare parts, servicing, मेंटेनेंस]
+
+  # ---------------- home appliance ----------------
+  cooling:
+    display: Cooling
+    display_hi: कूलिंग
+    terms: [cooling, cools, cold, chill, chilling, freezing, कूलिंग, ठंडा, thanda]
+  power_consumption:
+    display: Power consumption
+    display_hi: बिजली की खपत
+    terms: [power consumption, electricity, bijli, units, electricity bill, star rating, inverter, बिजली]

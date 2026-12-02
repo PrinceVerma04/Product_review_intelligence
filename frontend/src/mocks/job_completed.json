@@ -1,0 +1,70 @@
+{
+ "job_id": "4d0fd8df-fd18-4375-95f9-25d44feadc17",
+ "video_id": "demoVideo01",
+ "job_type": "analyze",
+ "status": "completed",
+ "stage": "complete",
+ "stage_label": "Complete",
+ "progress": 1.0,
+ "stages": [
+  {
+   "key": "extract_video_info",
+   "label": "Extracting video information",
+   "state": "done"
+  },
+  {
+   "key": "fetch_transcript",
+   "label": "Fetching transcript",
+   "state": "done"
+  },
+  {
+   "key": "fetch_comments",
+   "label": "Fetching comments",
+   "state": "done"
+  },
+  {
+   "key": "detect_language",
+   "label": "Detecting languages",
+   "state": "done"
+  },
+  {
+   "key": "identify_product",
+   "label": "Identifying the product",
+   "state": "done"
+  },
+  {
+   "key": "find_relevant_comments",
+   "label": "Finding relevant comments",
+   "state": "done"
+  },
+  {
+   "key": "extract_aspects",
+   "label": "Extracting aspects and sentiment",
+   "state": "done"
+  },
+  {
+   "key": "cluster_opinions",
+   "label": "Clustering opinions",
+   "state": "done"
+  },
+  {
+   "key": "detect_conflicts",
+   "label": "Detecting conflicts and building evidence",
+   "state": "done"
+  },
+  {
+   "key": "generate_summary",
+   "label": "Generating summary",
+   "state": "done"
+  },
+  {
+   "key": "complete",
+   "label": "Complete",
+   "state": "done"
+  }
+ ],
+ "analysis_id": "ce713657-6c51-49dc-995e-55bb0fd0884b",
+ "cached": false,
+ "error": null,
+ "warnings": []
+}
